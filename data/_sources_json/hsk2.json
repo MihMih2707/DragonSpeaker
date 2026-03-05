@@ -1,0 +1,2770 @@
+[
+  {
+    "hanzi": "为",
+    "pinyin": "wèi",
+    "definition_en": "do, handle, govern, act; be",
+    "stroke_count": 4,
+    "rank": 18,
+    "hsk": 2,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "为"
+    ],
+    "translation": "перевод отсутствует",
+    "ru": "перевод отсутствует",
+    "translation_ru": "перевод отсутствует"
+  },
+  {
+    "hanzi": "到",
+    "pinyin": "dào",
+    "definition_en": "go to, arrive, been to",
+    "stroke_count": 8,
+    "rank": 22,
+    "hsk": 2,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "到"
+    ],
+    "translation": "перевод отсутствует",
+    "ru": "перевод отсутствует",
+    "translation_ru": "перевод отсутствует"
+  },
+  {
+    "hanzi": "以",
+    "pinyin": "yǐ",
+    "definition_en": "by means of; thereby, therefore; consider as; in order to",
+    "stroke_count": 4,
+    "rank": 23,
+    "hsk": 2,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "以"
+    ],
+    "translation": "перевод отсутствует",
+    "ru": "перевод отсутствует",
+    "translation_ru": "перевод отсутствует"
+  },
+  {
+    "hanzi": "要",
+    "pinyin": "yào",
+    "definition_en": "necessary, essential; necessity",
+    "stroke_count": 9,
+    "rank": 26,
+    "hsk": 2,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "要"
+    ],
+    "translation": "перевод отсутствует",
+    "ru": "перевод отсутствует",
+    "translation_ru": "перевод отсутствует"
+  },
+  {
+    "hanzi": "就",
+    "pinyin": "jiù",
+    "definition_en": "just, simply; to come, go to; to approach, near",
+    "stroke_count": 12,
+    "rank": 27,
+    "hsk": 2,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "就"
+    ],
+    "translation": "перевод отсутствует",
+    "ru": "перевод отсутствует",
+    "translation_ru": "перевод отсутствует"
+  },
+  {
+    "hanzi": "可",
+    "pinyin": "kě",
+    "definition_en": "may, can, -able; possibly",
+    "stroke_count": 5,
+    "rank": 30,
+    "hsk": 2,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "可"
+    ],
+    "translation": "перевод отсутствует",
+    "ru": "перевод отсутствует",
+    "translation_ru": "перевод отсутствует"
+  },
+  {
+    "hanzi": "也",
+    "pinyin": "yě",
+    "definition_en": "also; classical final particle of strong affirmation or identity",
+    "stroke_count": 3,
+    "rank": 31,
+    "hsk": 2,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "也"
+    ],
+    "translation": "перевод отсутствует",
+    "ru": "перевод отсутствует",
+    "translation_ru": "перевод отсутствует"
+  },
+  {
+    "hanzi": "得",
+    "pinyin": "dé",
+    "definition_en": "obtain, get, gain, acquire",
+    "stroke_count": 11,
+    "rank": 39,
+    "hsk": 2,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "得"
+    ],
+    "translation": "перевод отсутствует",
+    "ru": "перевод отсутствует",
+    "translation_ru": "перевод отсутствует"
+  },
+  {
+    "hanzi": "着",
+    "pinyin": "zhe",
+    "definition_en": "make move, take action",
+    "stroke_count": 11,
+    "rank": 41,
+    "hsk": 2,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "着"
+    ],
+    "translation": "перевод отсутствует",
+    "ru": "перевод отсутствует",
+    "translation_ru": "перевод отсутствует"
+  },
+  {
+    "hanzi": "过",
+    "pinyin": "guò",
+    "definition_en": "pass, pass through, go across",
+    "stroke_count": 6,
+    "rank": 46,
+    "hsk": 2,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "过"
+    ],
+    "translation": "перевод отсутствует",
+    "ru": "перевод отсутствует",
+    "translation_ru": "перевод отсутствует"
+  },
+  {
+    "hanzi": "道",
+    "pinyin": "dào",
+    "definition_en": "path, road, street; method, way",
+    "stroke_count": 12,
+    "rank": 52,
+    "hsk": 2,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "道"
+    ],
+    "translation": "перевод отсутствует",
+    "ru": "перевод отсутствует",
+    "translation_ru": "перевод отсутствует"
+  },
+  {
+    "hanzi": "所",
+    "pinyin": "suǒ",
+    "definition_en": "place, location; numerary adjunct",
+    "stroke_count": 8,
+    "rank": 54,
+    "hsk": 2,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "所"
+    ],
+    "translation": "перевод отсутствует",
+    "ru": "перевод отсутствует",
+    "translation_ru": "перевод отсутствует"
+  },
+  {
+    "hanzi": "然",
+    "pinyin": "rán",
+    "definition_en": "yes, certainly; pledge, promise",
+    "stroke_count": 12,
+    "rank": 55,
+    "hsk": 2,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "然"
+    ],
+    "translation": "перевод отсутствует",
+    "ru": "перевод отсутствует",
+    "translation_ru": "перевод отсутствует"
+  },
+  {
+    "hanzi": "事",
+    "pinyin": "shì",
+    "definition_en": "affair, matter, business; to serve; accident, incident",
+    "stroke_count": 8,
+    "rank": 58,
+    "hsk": 2,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "事"
+    ],
+    "translation": "перевод отсутствует",
+    "ru": "перевод отсутствует",
+    "translation_ru": "перевод отсутствует"
+  },
+  {
+    "hanzi": "经",
+    "pinyin": "jīng",
+    "definition_en": "classic works; pass through",
+    "stroke_count": 8,
+    "rank": 62,
+    "hsk": 2,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "经"
+    ],
+    "translation": "перевод отсутствует",
+    "ru": "перевод отсутствует",
+    "translation_ru": "перевод отсутствует"
+  },
+  {
+    "hanzi": "动",
+    "pinyin": "dòng",
+    "definition_en": "move, happen; movement, action",
+    "stroke_count": 6,
+    "rank": 73,
+    "hsk": 2,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "动"
+    ],
+    "translation": "перевод отсутствует",
+    "ru": "перевод отсутствует",
+    "translation_ru": "перевод отсутствует"
+  },
+  {
+    "hanzi": "还",
+    "pinyin": "hái",
+    "definition_en": "still, yet, also, besides",
+    "stroke_count": 7,
+    "rank": 80,
+    "hsk": 2,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "还"
+    ],
+    "translation": "перевод отсутствует",
+    "ru": "перевод отсутствует",
+    "translation_ru": "перевод отсутствует"
+  },
+  {
+    "hanzi": "进",
+    "pinyin": "jìn",
+    "definition_en": "advance, make progress, enter",
+    "stroke_count": 7,
+    "rank": 81,
+    "hsk": 2,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "进"
+    ],
+    "translation": "перевод отсутствует",
+    "ru": "перевод отсутствует",
+    "translation_ru": "перевод отсутствует"
+  },
+  {
+    "hanzi": "但",
+    "pinyin": "dàn",
+    "definition_en": "only; but, however, yet, still",
+    "stroke_count": 7,
+    "rank": 95,
+    "hsk": 2,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "但"
+    ],
+    "translation": "перевод отсутствует",
+    "ru": "перевод отсутствует",
+    "translation_ru": "перевод отсутствует"
+  },
+  {
+    "hanzi": "因",
+    "pinyin": "yīn",
+    "definition_en": "cause, reason; by; because (of)",
+    "stroke_count": 6,
+    "rank": 96,
+    "hsk": 2,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "因"
+    ],
+    "translation": "перевод отсутствует",
+    "ru": "перевод отсутствует",
+    "translation_ru": "перевод отсутствует"
+  },
+  {
+    "hanzi": "从",
+    "pinyin": "cóng",
+    "definition_en": "from, by, since, whence, through",
+    "stroke_count": 4,
+    "rank": 98,
+    "hsk": 2,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "从"
+    ],
+    "translation": "перевод отсутствует",
+    "ru": "перевод отсутствует",
+    "translation_ru": "перевод отсутствует"
+  },
+  {
+    "hanzi": "日",
+    "pinyin": "rì",
+    "definition_en": "sun; day; daytime",
+    "stroke_count": 4,
+    "rank": 101,
+    "hsk": 2,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "日"
+    ],
+    "translation": "перевод отсутствует",
+    "ru": "перевод отсутствует",
+    "translation_ru": "перевод отсутствует"
+  },
+  {
+    "hanzi": "意",
+    "pinyin": "yì",
+    "definition_en": "thought, idea, opinion; think",
+    "stroke_count": 13,
+    "rank": 104,
+    "hsk": 2,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "意"
+    ],
+    "translation": "перевод отсутствует",
+    "ru": "перевод отсутствует",
+    "translation_ru": "перевод отсутствует"
+  },
+  {
+    "hanzi": "它",
+    "pinyin": "tā",
+    "definition_en": "it; other",
+    "stroke_count": 5,
+    "rank": 107,
+    "hsk": 2,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "它"
+    ],
+    "translation": "перевод отсутствует",
+    "ru": "перевод отсутствует",
+    "translation_ru": "перевод отсутствует"
+  },
+  {
+    "hanzi": "长",
+    "pinyin": "zhǎng",
+    "definition_en": "long; length; excel in; leader",
+    "stroke_count": 4,
+    "rank": 109,
+    "hsk": 2,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "长"
+    ],
+    "translation": "перевод отсутствует",
+    "ru": "перевод отсутствует",
+    "translation_ru": "перевод отсутствует"
+  },
+  {
+    "hanzi": "第",
+    "pinyin": "dì",
+    "definition_en": "sequence, number; grade, degree",
+    "stroke_count": 11,
+    "rank": 114,
+    "hsk": 2,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "第"
+    ],
+    "translation": "перевод отсутствует",
+    "ru": "перевод отсутствует",
+    "translation_ru": "перевод отсутствует"
+  },
+  {
+    "hanzi": "公",
+    "pinyin": "gōng",
+    "definition_en": "fair, equitable; public; duke",
+    "stroke_count": 4,
+    "rank": 115,
+    "hsk": 2,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "公"
+    ],
+    "translation": "перевод отсутствует",
+    "ru": "перевод отсутствует",
+    "translation_ru": "перевод отсутствует"
+  },
+  {
+    "hanzi": "已",
+    "pinyin": "yǐ",
+    "definition_en": "already; finished; stop",
+    "stroke_count": 3,
+    "rank": 117,
+    "hsk": 2,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "已"
+    ],
+    "translation": "перевод отсутствует",
+    "ru": "перевод отсутствует",
+    "translation_ru": "перевод отсутствует"
+  },
+  {
+    "hanzi": "情",
+    "pinyin": "qíng",
+    "definition_en": "feeling, sentiment, emotion",
+    "stroke_count": 11,
+    "rank": 120,
+    "hsk": 2,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "情"
+    ],
+    "translation": "перевод отсутствует",
+    "ru": "перевод отсутствует",
+    "translation_ru": "перевод отсутствует"
+  },
+  {
+    "hanzi": "知",
+    "pinyin": "zhī",
+    "definition_en": "know, perceive, comprehend",
+    "stroke_count": 8,
+    "rank": 123,
+    "hsk": 2,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "知"
+    ],
+    "translation": "перевод отсутствует",
+    "ru": "перевод отсутствует",
+    "translation_ru": "перевод отсутствует"
+  },
+  {
+    "hanzi": "正",
+    "pinyin": "zhèng",
+    "definition_en": "right, proper, correct",
+    "stroke_count": 5,
+    "rank": 129,
+    "hsk": 2,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "正"
+    ],
+    "translation": "перевод отсутствует",
+    "ru": "перевод отсутствует",
+    "translation_ru": "перевод отсутствует"
+  },
+  {
+    "hanzi": "外",
+    "pinyin": "wài",
+    "definition_en": "out, outside, external; foreign",
+    "stroke_count": 5,
+    "rank": 131,
+    "hsk": 2,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "外"
+    ],
+    "translation": "перевод отсутствует",
+    "ru": "перевод отсутствует",
+    "translation_ru": "перевод отсутствует"
+  },
+  {
+    "hanzi": "两",
+    "pinyin": "liǎng",
+    "definition_en": "two, both, pair, couple; ounce",
+    "stroke_count": 7,
+    "rank": 133,
+    "hsk": 2,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "两"
+    ],
+    "translation": "перевод отсутствует",
+    "ru": "перевод отсутствует",
+    "translation_ru": "перевод отсутствует"
+  },
+  {
+    "hanzi": "间",
+    "pinyin": "jiān",
+    "definition_en": "midpoint, space; place, locality",
+    "stroke_count": 7,
+    "rank": 135,
+    "hsk": 2,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "间"
+    ],
+    "translation": "перевод отсутствует",
+    "ru": "перевод отсутствует",
+    "translation_ru": "перевод отсутствует"
+  },
+  {
+    "hanzi": "问",
+    "pinyin": "wèn",
+    "definition_en": "ask about, inquire after",
+    "stroke_count": 6,
+    "rank": 137,
+    "hsk": 2,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "问"
+    ],
+    "translation": "перевод отсутствует",
+    "ru": "перевод отсутствует",
+    "translation_ru": "перевод отсутствует"
+  },
+  {
+    "hanzi": "最",
+    "pinyin": "zuì",
+    "definition_en": "most, extremely, exceedingly",
+    "stroke_count": 12,
+    "rank": 139,
+    "hsk": 2,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "最"
+    ],
+    "translation": "перевод отсутствует",
+    "ru": "перевод отсутствует",
+    "translation_ru": "перевод отсутствует"
+  },
+  {
+    "hanzi": "手",
+    "pinyin": "shǒu",
+    "definition_en": "hand",
+    "stroke_count": 4,
+    "rank": 143,
+    "hsk": 2,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "手"
+    ],
+    "translation": "перевод отсутствует",
+    "ru": "перевод отсутствует",
+    "translation_ru": "перевод отсутствует"
+  },
+  {
+    "hanzi": "体",
+    "pinyin": "tǐ",
+    "definition_en": "body; group, class, body, unit; inferior",
+    "stroke_count": 7,
+    "rank": 149,
+    "hsk": 2,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "体"
+    ],
+    "translation": "перевод отсутствует",
+    "ru": "перевод отсутствует",
+    "translation_ru": "перевод отсутствует"
+  },
+  {
+    "hanzi": "等",
+    "pinyin": "děng",
+    "definition_en": "ждать; и т.д.",
+    "stroke_count": 12,
+    "rank": 158,
+    "hsk": 2,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "等"
+    ],
+    "translation": "перевод отсутствует",
+    "ru": "ждать; и т.д.",
+    "translation_ru": "ждать; и т.д."
+  },
+  {
+    "hanzi": "新",
+    "pinyin": "xīn",
+    "definition_en": "new, recent, fresh, modern",
+    "stroke_count": 13,
+    "rank": 161,
+    "hsk": 2,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "新"
+    ],
+    "translation": "перевод отсутствует",
+    "ru": "перевод отсутствует",
+    "translation_ru": "перевод отсутствует"
+  },
+  {
+    "hanzi": "身",
+    "pinyin": "shēn",
+    "definition_en": "body; trunk, hull; rad. no. 158",
+    "stroke_count": 7,
+    "rank": 164,
+    "hsk": 2,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "身"
+    ],
+    "translation": "перевод отсутствует",
+    "ru": "перевод отсутствует",
+    "translation_ru": "перевод отсутствует"
+  },
+  {
+    "hanzi": "表",
+    "pinyin": "biǎo",
+    "definition_en": "show, express, manifest, display",
+    "stroke_count": 8,
+    "rank": 177,
+    "hsk": 2,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "表"
+    ],
+    "translation": "перевод отсутствует",
+    "ru": "перевод отсутствует",
+    "translation_ru": "перевод отсутствует"
+  },
+  {
+    "hanzi": "给",
+    "pinyin": "gěi",
+    "definition_en": "give; by, for",
+    "stroke_count": 9,
+    "rank": 180,
+    "hsk": 2,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "给"
+    ],
+    "translation": "перевод отсутствует",
+    "ru": "перевод отсутствует",
+    "translation_ru": "перевод отсутствует"
+  },
+  {
+    "hanzi": "次",
+    "pinyin": "cì",
+    "definition_en": "order, sequence; next",
+    "stroke_count": 6,
+    "rank": 183,
+    "hsk": 2,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "次"
+    ],
+    "translation": "перевод отсутствует",
+    "ru": "перевод отсутствует",
+    "translation_ru": "перевод отсутствует"
+  },
+  {
+    "hanzi": "门",
+    "pinyin": "mén",
+    "definition_en": "gate, door, entrance, opening",
+    "stroke_count": 3,
+    "rank": 185,
+    "hsk": 2,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "门"
+    ],
+    "translation": "перевод отсутствует",
+    "ru": "перевод отсутствует",
+    "translation_ru": "перевод отсутствует"
+  },
+  {
+    "hanzi": "常",
+    "pinyin": "cháng",
+    "definition_en": "common, normal, frequent, regular",
+    "stroke_count": 11,
+    "rank": 187,
+    "hsk": 2,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "常"
+    ],
+    "translation": "перевод отсутствует",
+    "ru": "перевод отсутствует",
+    "translation_ru": "перевод отсутствует"
+  },
+  {
+    "hanzi": "教",
+    "pinyin": "jiào",
+    "definition_en": "teach, class",
+    "stroke_count": 11,
+    "rank": 191,
+    "hsk": 2,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "教"
+    ],
+    "translation": "перевод отсутствует",
+    "ru": "перевод отсутствует",
+    "translation_ru": "перевод отсутствует"
+  },
+  {
+    "hanzi": "比",
+    "pinyin": "bǐ",
+    "definition_en": "to compare, liken; comparison; than",
+    "stroke_count": 4,
+    "rank": 199,
+    "hsk": 2,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "比"
+    ],
+    "translation": "перевод отсутствует",
+    "ru": "перевод отсутствует",
+    "translation_ru": "перевод отсутствует"
+  },
+  {
+    "hanzi": "员",
+    "pinyin": "yuán",
+    "definition_en": "member; personnel, staff member",
+    "stroke_count": 7,
+    "rank": 200,
+    "hsk": 2,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "员"
+    ],
+    "translation": "перевод отсутствует",
+    "ru": "перевод отсутствует",
+    "translation_ru": "перевод отсутствует"
+  },
+  {
+    "hanzi": "真",
+    "pinyin": "zhēn",
+    "definition_en": "real, actual, true, genuine",
+    "stroke_count": 10,
+    "rank": 204,
+    "hsk": 2,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "真"
+    ],
+    "translation": "перевод отсутствует",
+    "ru": "перевод отсутствует",
+    "translation_ru": "перевод отсутствует"
+  },
+  {
+    "hanzi": "走",
+    "pinyin": "zǒu",
+    "definition_en": "walk, go on foot; run; leave",
+    "stroke_count": 7,
+    "rank": 207,
+    "hsk": 2,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "走"
+    ],
+    "translation": "перевод отсутствует",
+    "ru": "перевод отсутствует",
+    "translation_ru": "перевод отсутствует"
+  },
+  {
+    "hanzi": "条",
+    "pinyin": "tiáo",
+    "definition_en": "clause, condition; string, stripe",
+    "stroke_count": 7,
+    "rank": 214,
+    "hsk": 2,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "条"
+    ],
+    "translation": "перевод отсутствует",
+    "ru": "перевод отсутствует",
+    "translation_ru": "перевод отсутствует"
+  },
+  {
+    "hanzi": "题",
+    "pinyin": "tí",
+    "definition_en": "forehead; title, headline; theme",
+    "stroke_count": 15,
+    "rank": 218,
+    "hsk": 2,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "题"
+    ],
+    "translation": "перевод отсутствует",
+    "ru": "перевод отсутствует",
+    "translation_ru": "перевод отсутствует"
+  },
+  {
+    "hanzi": "别",
+    "pinyin": "bié",
+    "definition_en": "separate, other; do not",
+    "stroke_count": 7,
+    "rank": 222,
+    "hsk": 2,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "别"
+    ],
+    "translation": "перевод отсутствует",
+    "ru": "перевод отсутствует",
+    "translation_ru": "перевод отсутствует"
+  },
+  {
+    "hanzi": "报",
+    "pinyin": "bào",
+    "definition_en": "report, tell, announce",
+    "stroke_count": 7,
+    "rank": 234,
+    "hsk": 2,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "报"
+    ],
+    "translation": "перевод отсутствует",
+    "ru": "перевод отсутствует",
+    "translation_ru": "перевод отсутствует"
+  },
+  {
+    "hanzi": "务",
+    "pinyin": "wù",
+    "definition_en": "affairs, business; must, should",
+    "stroke_count": 5,
+    "rank": 245,
+    "hsk": 2,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "务"
+    ],
+    "translation": "перевод отсутствует",
+    "ru": "перевод отсутствует",
+    "translation_ru": "перевод отсутствует"
+  },
+  {
+    "hanzi": "场",
+    "pinyin": "chǎng",
+    "definition_en": "open space, field, market",
+    "stroke_count": 6,
+    "rank": 249,
+    "hsk": 2,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "场"
+    ],
+    "translation": "перевод отсутствует",
+    "ru": "перевод отсутствует",
+    "translation_ru": "перевод отсутствует"
+  },
+  {
+    "hanzi": "件",
+    "pinyin": "jiàn",
+    "definition_en": "numerary adjunct for article; matter",
+    "stroke_count": 6,
+    "rank": 250,
+    "hsk": 2,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "件"
+    ],
+    "translation": "перевод отсутствует",
+    "ru": "перевод отсутствует",
+    "translation_ru": "перевод отсутствует"
+  },
+  {
+    "hanzi": "便",
+    "pinyin": "biàn",
+    "definition_en": "convenience, ease; expedient",
+    "stroke_count": 9,
+    "rank": 271,
+    "hsk": 2,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "便"
+    ],
+    "translation": "перевод отсутствует",
+    "ru": "перевод отсутствует",
+    "translation_ru": "перевод отсутствует"
+  },
+  {
+    "hanzi": "司",
+    "pinyin": "sī",
+    "definition_en": "take charge of, control, manage; officer",
+    "stroke_count": 5,
+    "rank": 278,
+    "hsk": 2,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "司"
+    ],
+    "translation": "перевод отсутствует",
+    "ru": "перевод отсутствует",
+    "translation_ru": "перевод отсутствует"
+  },
+  {
+    "hanzi": "眼",
+    "pinyin": "yǎn",
+    "definition_en": "eye; eyelet, hole, opening",
+    "stroke_count": 11,
+    "rank": 281,
+    "hsk": 2,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "眼"
+    ],
+    "translation": "перевод отсутствует",
+    "ru": "перевод отсутствует",
+    "translation_ru": "перевод отсутствует"
+  },
+  {
+    "hanzi": "非",
+    "pinyin": "fēi",
+    "definition_en": "not, negative, non-; oppose",
+    "stroke_count": 8,
+    "rank": 283,
+    "hsk": 2,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "非"
+    ],
+    "translation": "перевод отсутствует",
+    "ru": "перевод отсутствует",
+    "translation_ru": "перевод отсутствует"
+  },
+  {
+    "hanzi": "白",
+    "pinyin": "bái",
+    "definition_en": "white; pure, unblemished; bright",
+    "stroke_count": 5,
+    "rank": 286,
+    "hsk": 2,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "白"
+    ],
+    "translation": "перевод отсутствует",
+    "ru": "перевод отсутствует",
+    "translation_ru": "перевод отсутствует"
+  },
+  {
+    "hanzi": "思",
+    "pinyin": "sī",
+    "definition_en": "think, consider, ponder; final particle",
+    "stroke_count": 9,
+    "rank": 298,
+    "hsk": 2,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "思"
+    ],
+    "translation": "перевод отсутствует",
+    "ru": "перевод отсутствует",
+    "translation_ru": "перевод отсутствует"
+  },
+  {
+    "hanzi": "完",
+    "pinyin": "wán",
+    "definition_en": "complete, finish, settle; whole",
+    "stroke_count": 7,
+    "rank": 301,
+    "hsk": 2,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "完"
+    ],
+    "translation": "перевод отсутствует",
+    "ru": "перевод отсутствует",
+    "translation_ru": "перевод отсутствует"
+  },
+  {
+    "hanzi": "色",
+    "pinyin": "sè",
+    "definition_en": "color, tint, hue, shade; form, body; beauty, desire for beauty",
+    "stroke_count": 6,
+    "rank": 304,
+    "hsk": 2,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "色"
+    ],
+    "translation": "перевод отсутствует",
+    "ru": "перевод отсутствует",
+    "translation_ru": "перевод отсутствует"
+  },
+  {
+    "hanzi": "路",
+    "pinyin": "lù",
+    "definition_en": "road, path, street; journey",
+    "stroke_count": 13,
+    "rank": 305,
+    "hsk": 2,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "路"
+    ],
+    "translation": "перевод отсутствует",
+    "ru": "перевод отсутствует",
+    "translation_ru": "перевод отсутствует"
+  },
+  {
+    "hanzi": "告",
+    "pinyin": "gào",
+    "definition_en": "tell, announce, inform; accuse",
+    "stroke_count": 7,
+    "rank": 310,
+    "hsk": 2,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "告"
+    ],
+    "translation": "перевод отсутствует",
+    "ru": "перевод отсутствует",
+    "translation_ru": "перевод отсутствует"
+  },
+  {
+    "hanzi": "边",
+    "pinyin": "biān",
+    "definition_en": "edge, margin, side, border",
+    "stroke_count": 5,
+    "rank": 316,
+    "hsk": 2,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "边"
+    ],
+    "translation": "перевод отсутствует",
+    "ru": "перевод отсутствует",
+    "translation_ru": "перевод отсутствует"
+  },
+  {
+    "hanzi": "望",
+    "pinyin": "wàng",
+    "definition_en": "to look at, look forward; to hope, expect",
+    "stroke_count": 11,
+    "rank": 326,
+    "hsk": 2,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "望"
+    ],
+    "translation": "перевод отсутствует",
+    "ru": "перевод отсутствует",
+    "translation_ru": "перевод отсутствует"
+  },
+  {
+    "hanzi": "共",
+    "pinyin": "gòng",
+    "definition_en": "together with, all, total; to share",
+    "stroke_count": 6,
+    "rank": 330,
+    "hsk": 2,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "共"
+    ],
+    "translation": "перевод отсутствует",
+    "ru": "перевод отсутствует",
+    "translation_ru": "перевод отсутствует"
+  },
+  {
+    "hanzi": "让",
+    "pinyin": "ràng",
+    "definition_en": "allow, permit, yield, concede",
+    "stroke_count": 5,
+    "rank": 339,
+    "hsk": 2,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "让"
+    ],
+    "translation": "перевод отсутствует",
+    "ru": "перевод отсутствует",
+    "translation_ru": "перевод отсутствует"
+  },
+  {
+    "hanzi": "运",
+    "pinyin": "yùn",
+    "definition_en": "run; simplified form of",
+    "stroke_count": 7,
+    "rank": 345,
+    "hsk": 2,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "运"
+    ],
+    "translation": "перевод отсутствует",
+    "ru": "перевод отсутствует",
+    "translation_ru": "перевод отсутствует"
+  },
+  {
+    "hanzi": "笑",
+    "pinyin": "xiào",
+    "definition_en": "smile, laugh, giggle; snicker",
+    "stroke_count": 10,
+    "rank": 346,
+    "hsk": 2,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "笑"
+    ],
+    "translation": "перевод отсутствует",
+    "ru": "перевод отсутствует",
+    "translation_ru": "перевод отсутствует"
+  },
+  {
+    "hanzi": "步",
+    "pinyin": "bù",
+    "definition_en": "step, pace; walk, stroll",
+    "stroke_count": 7,
+    "rank": 349,
+    "hsk": 2,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "步"
+    ],
+    "translation": "перевод отсутствует",
+    "ru": "перевод отсутствует",
+    "translation_ru": "перевод отсутствует"
+  },
+  {
+    "hanzi": "每",
+    "pinyin": "měi",
+    "definition_en": "every, each",
+    "stroke_count": 7,
+    "rank": 359,
+    "hsk": 2,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "每"
+    ],
+    "translation": "перевод отсутствует",
+    "ru": "перевод отсутствует",
+    "translation_ru": "перевод отсутствует"
+  },
+  {
+    "hanzi": "快",
+    "pinyin": "kuài",
+    "definition_en": "rapid, quick, speedy, fast; soon",
+    "stroke_count": 7,
+    "rank": 366,
+    "hsk": 2,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "快"
+    ],
+    "translation": "перевод отсутствует",
+    "ru": "перевод отсутствует",
+    "translation_ru": "перевод отсутствует"
+  },
+  {
+    "hanzi": "往",
+    "pinyin": "wǎng",
+    "definition_en": "go, depart; past, formerly",
+    "stroke_count": 8,
+    "rank": 369,
+    "hsk": 2,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "往"
+    ],
+    "translation": "перевод отсутствует",
+    "ru": "перевод отсутствует",
+    "translation_ru": "перевод отсутствует"
+  },
+  {
+    "hanzi": "近",
+    "pinyin": "jìn",
+    "definition_en": "near, close; approach; intimate",
+    "stroke_count": 7,
+    "rank": 374,
+    "hsk": 2,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "近"
+    ],
+    "translation": "перевод отсутствует",
+    "ru": "перевод отсутствует",
+    "translation_ru": "перевод отсутствует"
+  },
+  {
+    "hanzi": "夫",
+    "pinyin": "fū",
+    "definition_en": "man, male adult, husband; those",
+    "stroke_count": 4,
+    "rank": 377,
+    "hsk": 2,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "夫"
+    ],
+    "translation": "перевод отсутствует",
+    "ru": "перевод отсутствует",
+    "translation_ru": "перевод отсутствует"
+  },
+  {
+    "hanzi": "准",
+    "pinyin": "zhǔn",
+    "definition_en": "approve, allow, permit; in accord",
+    "stroke_count": 10,
+    "rank": 379,
+    "hsk": 2,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "准"
+    ],
+    "translation": "перевод отсутствует",
+    "ru": "перевод отсутствует",
+    "translation_ru": "перевод отсутствует"
+  },
+  {
+    "hanzi": "始",
+    "pinyin": "shǐ",
+    "definition_en": "begin, start; then, only then",
+    "stroke_count": 8,
+    "rank": 381,
+    "hsk": 2,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "始"
+    ],
+    "translation": "перевод отсутствует",
+    "ru": "перевод отсутствует",
+    "translation_ru": "перевод отсутствует"
+  },
+  {
+    "hanzi": "远",
+    "pinyin": "yuǎn",
+    "definition_en": "distant, remote, far; profound",
+    "stroke_count": 7,
+    "rank": 386,
+    "hsk": 2,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "远"
+    ],
+    "translation": "перевод отсутствует",
+    "ru": "перевод отсутствует",
+    "translation_ru": "перевод отсутствует"
+  },
+  {
+    "hanzi": "备",
+    "pinyin": "bèi",
+    "definition_en": "prepare, ready, perfect",
+    "stroke_count": 8,
+    "rank": 397,
+    "hsk": 2,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "备"
+    ],
+    "translation": "перевод отсутствует",
+    "ru": "перевод отсутствует",
+    "translation_ru": "перевод отсутствует"
+  },
+  {
+    "hanzi": "百",
+    "pinyin": "bǎi",
+    "definition_en": "one hundred; numerous, many",
+    "stroke_count": 6,
+    "rank": 407,
+    "hsk": 2,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "百"
+    ],
+    "translation": "перевод отсутствует",
+    "ru": "перевод отсутствует",
+    "translation_ru": "перевод отсутствует"
+  },
+  {
+    "hanzi": "离",
+    "pinyin": "lí",
+    "definition_en": "rare beast; strange; elegant",
+    "stroke_count": 10,
+    "rank": 418,
+    "hsk": 2,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "离"
+    ],
+    "translation": "перевод отсутствует",
+    "ru": "перевод отсутствует",
+    "translation_ru": "перевод отсутствует"
+  },
+  {
+    "hanzi": "病",
+    "pinyin": "bìng",
+    "definition_en": "illness, sickness, disease",
+    "stroke_count": 10,
+    "rank": 427,
+    "hsk": 2,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "病"
+    ],
+    "translation": "перевод отсутствует",
+    "ru": "перевод отсутствует",
+    "translation_ru": "перевод отсутствует"
+  },
+  {
+    "hanzi": "息",
+    "pinyin": "xī",
+    "definition_en": "rest, put stop to, end, cease",
+    "stroke_count": 10,
+    "rank": 428,
+    "hsk": 2,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "息"
+    ],
+    "translation": "перевод отсутствует",
+    "ru": "перевод отсутствует",
+    "translation_ru": "перевод отсутствует"
+  },
+  {
+    "hanzi": "火",
+    "pinyin": "huǒ",
+    "definition_en": "fire, flame; burn; anger, rage",
+    "stroke_count": 4,
+    "rank": 433,
+    "hsk": 2,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "火"
+    ],
+    "translation": "перевод отсутствует",
+    "ru": "перевод отсутствует",
+    "translation_ru": "перевод отсутствует"
+  },
+  {
+    "hanzi": "早",
+    "pinyin": "zǎo",
+    "definition_en": "early; soon; morning",
+    "stroke_count": 6,
+    "rank": 462,
+    "hsk": 2,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "早"
+    ],
+    "translation": "перевод отсутствует",
+    "ru": "перевод отсутствует",
+    "translation_ru": "перевод отсутствует"
+  },
+  {
+    "hanzi": "找",
+    "pinyin": "zhǎo",
+    "definition_en": "search, seek, look for; find",
+    "stroke_count": 7,
+    "rank": 466,
+    "hsk": 2,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "找"
+    ],
+    "translation": "перевод отсутствует",
+    "ru": "перевод отсутствует",
+    "translation_ru": "перевод отсутствует"
+  },
+  {
+    "hanzi": "吧",
+    "pinyin": "ba",
+    "definition_en": "emphatic final particle",
+    "stroke_count": 7,
+    "rank": 470,
+    "hsk": 2,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "吧"
+    ],
+    "translation": "перевод отсутствует",
+    "ru": "перевод отсутствует",
+    "translation_ru": "перевод отсутствует"
+  },
+  {
+    "hanzi": "考",
+    "pinyin": "kǎo",
+    "definition_en": "examine, test; investigate",
+    "stroke_count": 6,
+    "rank": 495,
+    "hsk": 2,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "考"
+    ],
+    "translation": "перевод отсутствует",
+    "ru": "перевод отсутствует",
+    "translation_ru": "перевод отсутствует"
+  },
+  {
+    "hanzi": "红",
+    "pinyin": "hóng",
+    "definition_en": "red, vermillion; blush, flush",
+    "stroke_count": 6,
+    "rank": 502,
+    "hsk": 2,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "红"
+    ],
+    "translation": "перевод отсутствует",
+    "ru": "перевод отсутствует",
+    "translation_ru": "перевод отсутствует"
+  },
+  {
+    "hanzi": "虽",
+    "pinyin": "suī",
+    "definition_en": "although, even if",
+    "stroke_count": 9,
+    "rank": 504,
+    "hsk": 2,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "虽"
+    ],
+    "translation": "перевод отсутствует",
+    "ru": "перевод отсутствует",
+    "translation_ru": "перевод отсутствует"
+  },
+  {
+    "hanzi": "希",
+    "pinyin": "xī",
+    "definition_en": "rare; hope, expect, strive for",
+    "stroke_count": 7,
+    "rank": 508,
+    "hsk": 2,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "希"
+    ],
+    "translation": "перевод отсутствует",
+    "ru": "перевод отсутствует",
+    "translation_ru": "перевод отсутствует"
+  },
+  {
+    "hanzi": "房",
+    "pinyin": "fáng",
+    "definition_en": "house, building; room",
+    "stroke_count": 8,
+    "rank": 512,
+    "hsk": 2,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "房"
+    ],
+    "translation": "перевод отсутствует",
+    "ru": "перевод отсутствует",
+    "translation_ru": "перевод отсутствует"
+  },
+  {
+    "hanzi": "黑",
+    "pinyin": "hēi",
+    "definition_en": "black; dark; evil, sinister",
+    "stroke_count": 12,
+    "rank": 519,
+    "hsk": 2,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "黑"
+    ],
+    "translation": "перевод отсутствует",
+    "ru": "перевод отсутствует",
+    "translation_ru": "перевод отсутствует"
+  },
+  {
+    "hanzi": "足",
+    "pinyin": "zú",
+    "definition_en": "foot; attain, satisfy, enough",
+    "stroke_count": 7,
+    "rank": 527,
+    "hsk": 2,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "足"
+    ],
+    "translation": "перевод отсутствует",
+    "ru": "перевод отсутствует",
+    "translation_ru": "перевод отсутствует"
+  },
+  {
+    "hanzi": "孩",
+    "pinyin": "hái",
+    "definition_en": "baby, child; children",
+    "stroke_count": 9,
+    "rank": 533,
+    "hsk": 2,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "孩"
+    ],
+    "translation": "перевод отсутствует",
+    "ru": "перевод отсутствует",
+    "translation_ru": "перевод отсутствует"
+  },
+  {
+    "hanzi": "站",
+    "pinyin": "zhàn",
+    "definition_en": "stand up; a stand, station",
+    "stroke_count": 10,
+    "rank": 544,
+    "hsk": 2,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "站"
+    ],
+    "translation": "перевод отсутствует",
+    "ru": "перевод отсутствует",
+    "translation_ru": "перевод отсутствует"
+  },
+  {
+    "hanzi": "诉",
+    "pinyin": "sù",
+    "definition_en": "accuse; sue; inform; narrate",
+    "stroke_count": 7,
+    "rank": 595,
+    "hsk": 2,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "诉"
+    ],
+    "translation": "перевод отсутствует",
+    "ru": "перевод отсутствует",
+    "translation_ru": "перевод отсутствует"
+  },
+  {
+    "hanzi": "千",
+    "pinyin": "qiān",
+    "definition_en": "thousand; many, numerous; very; (Cant.) a cheater, swindler",
+    "stroke_count": 3,
+    "rank": 599,
+    "hsk": 2,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "千"
+    ],
+    "translation": "перевод отсутствует",
+    "ru": "перевод отсутствует",
+    "translation_ru": "перевод отсутствует"
+  },
+  {
+    "hanzi": "男",
+    "pinyin": "nán",
+    "definition_en": "male, man; son; baron; surname",
+    "stroke_count": 7,
+    "rank": 602,
+    "hsk": 2,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "男"
+    ],
+    "translation": "перевод отсутствует",
+    "ru": "перевод отсутствует",
+    "translation_ru": "перевод отсутствует"
+  },
+  {
+    "hanzi": "助",
+    "pinyin": "zhù",
+    "definition_en": "help, aid, assist",
+    "stroke_count": 7,
+    "rank": 607,
+    "hsk": 2,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "助"
+    ],
+    "translation": "перевод отсутствует",
+    "ru": "перевод отсутствует",
+    "translation_ru": "перевод отсутствует"
+  },
+  {
+    "hanzi": "乐",
+    "pinyin": "lè",
+    "definition_en": "happy, glad; enjoyable; music",
+    "stroke_count": 5,
+    "rank": 619,
+    "hsk": 2,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "乐"
+    ],
+    "translation": "перевод отсутствует",
+    "ru": "перевод отсутствует",
+    "translation_ru": "перевод отсутствует"
+  },
+  {
+    "hanzi": "球",
+    "pinyin": "qiú",
+    "definition_en": "ball, sphere, globe; round",
+    "stroke_count": 11,
+    "rank": 628,
+    "hsk": 2,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "球"
+    ],
+    "translation": "перевод отсутствует",
+    "ru": "перевод отсутствует",
+    "translation_ru": "перевод отсутствует"
+  },
+  {
+    "hanzi": "错",
+    "pinyin": "cuò",
+    "definition_en": "error, blunder, mistake; wrong",
+    "stroke_count": 13,
+    "rank": 638,
+    "hsk": 2,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "错"
+    ],
+    "translation": "перевод отсутствует",
+    "ru": "перевод отсутствует",
+    "translation_ru": "перевод отсутствует"
+  },
+  {
+    "hanzi": "晚",
+    "pinyin": "wǎn",
+    "definition_en": "night, evening; late",
+    "stroke_count": 11,
+    "rank": 641,
+    "hsk": 2,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "晚"
+    ],
+    "translation": "перевод отсутствует",
+    "ru": "перевод отсутствует",
+    "translation_ru": "перевод отсутствует"
+  },
+  {
+    "hanzi": "试",
+    "pinyin": "shì",
+    "definition_en": "test, try, experiment",
+    "stroke_count": 8,
+    "rank": 643,
+    "hsk": 2,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "试"
+    ],
+    "translation": "перевод отсутствует",
+    "ru": "перевод отсутствует",
+    "translation_ru": "перевод отсутствует"
+  },
+  {
+    "hanzi": "送",
+    "pinyin": "sòng",
+    "definition_en": "see off, send off; dispatch, give",
+    "stroke_count": 9,
+    "rank": 656,
+    "hsk": 2,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "送"
+    ],
+    "translation": "перевод отсутствует",
+    "ru": "перевод отсутствует",
+    "translation_ru": "перевод отсутствует"
+  },
+  {
+    "hanzi": "药",
+    "pinyin": "yào",
+    "definition_en": "leaf of Dahurian angelica plant; medicine",
+    "stroke_count": 9,
+    "rank": 662,
+    "hsk": 2,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "药"
+    ],
+    "translation": "перевод отсутствует",
+    "ru": "перевод отсутствует",
+    "translation_ru": "перевод отсутствует"
+  },
+  {
+    "hanzi": "游",
+    "pinyin": "yóu",
+    "definition_en": "to swim; float, drift; wander, roam",
+    "stroke_count": 12,
+    "rank": 695,
+    "hsk": 2,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "游"
+    ],
+    "translation": "перевод отсутствует",
+    "ru": "перевод отсутствует",
+    "translation_ru": "перевод отсутствует"
+  },
+  {
+    "hanzi": "室",
+    "pinyin": "shì",
+    "definition_en": "room, home, house, chamber",
+    "stroke_count": 9,
+    "rank": 708,
+    "hsk": 2,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "室"
+    ],
+    "translation": "перевод отсутствует",
+    "ru": "перевод отсутствует",
+    "translation_ru": "перевод отсутствует"
+  },
+  {
+    "hanzi": "您",
+    "pinyin": "nín",
+    "definition_en": "Вы (вежл.)",
+    "stroke_count": 11,
+    "rank": 726,
+    "hsk": 2,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "您"
+    ],
+    "translation": "перевод отсутствует",
+    "ru": "Вы (вежл.)",
+    "translation_ru": "Вы (вежл.)"
+  },
+  {
+    "hanzi": "帮",
+    "pinyin": "bāng",
+    "definition_en": "help, assist; defend; shoe upper",
+    "stroke_count": 9,
+    "rank": 769,
+    "hsk": 2,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "帮"
+    ],
+    "translation": "перевод отсутствует",
+    "ru": "перевод отсутствует",
+    "translation_ru": "перевод отсутствует"
+  },
+  {
+    "hanzi": "左",
+    "pinyin": "zuǒ",
+    "definition_en": "left; east; unorthodox, improper",
+    "stroke_count": 5,
+    "rank": 782,
+    "hsk": 2,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "左"
+    ],
+    "translation": "перевод отсутствует",
+    "ru": "перевод отсутствует",
+    "translation_ru": "перевод отсутствует"
+  },
+  {
+    "hanzi": "右",
+    "pinyin": "yòu",
+    "definition_en": "right; west; right-wing",
+    "stroke_count": 5,
+    "rank": 783,
+    "hsk": 2,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "右"
+    ],
+    "translation": "перевод отсутствует",
+    "ru": "перевод отсутствует",
+    "translation_ru": "перевод отсутствует"
+  },
+  {
+    "hanzi": "穿",
+    "pinyin": "chuān",
+    "definition_en": "penetrate, pierce, drill; wear",
+    "stroke_count": 9,
+    "rank": 785,
+    "hsk": 2,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "穿"
+    ],
+    "translation": "перевод отсутствует",
+    "ru": "перевод отсутствует",
+    "translation_ru": "перевод отсутствует"
+  },
+  {
+    "hanzi": "哥",
+    "pinyin": "gē",
+    "definition_en": "elder brother",
+    "stroke_count": 10,
+    "rank": 804,
+    "hsk": 2,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "哥"
+    ],
+    "translation": "перевод отсутствует",
+    "ru": "перевод отсутствует",
+    "translation_ru": "перевод отсутствует"
+  },
+  {
+    "hanzi": "弟",
+    "pinyin": "dì",
+    "definition_en": "young brother; junior; i, me",
+    "stroke_count": 7,
+    "rank": 816,
+    "hsk": 2,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "弟"
+    ],
+    "translation": "перевод отсутствует",
+    "ru": "перевод отсутствует",
+    "translation_ru": "перевод отсутствует"
+  },
+  {
+    "hanzi": "慢",
+    "pinyin": "màn",
+    "definition_en": "slow(ly), leisurely, sluggish",
+    "stroke_count": 14,
+    "rank": 822,
+    "hsk": 2,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "慢"
+    ],
+    "translation": "перевод отсутствует",
+    "ru": "перевод отсутствует",
+    "translation_ru": "перевод отсутствует"
+  },
+  {
+    "hanzi": "忙",
+    "pinyin": "máng",
+    "definition_en": "busy, pressed for time; hustling",
+    "stroke_count": 6,
+    "rank": 827,
+    "hsk": 2,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "忙"
+    ],
+    "translation": "перевод отсутствует",
+    "ru": "перевод отсутствует",
+    "translation_ru": "перевод отсутствует"
+  },
+  {
+    "hanzi": "介",
+    "pinyin": "jiè",
+    "definition_en": "forerunner, herald, harbinger; to lie between; sea shell; to wear armor",
+    "stroke_count": 4,
+    "rank": 831,
+    "hsk": 2,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "介"
+    ],
+    "translation": "перевод отсутствует",
+    "ru": "перевод отсутствует",
+    "translation_ru": "перевод отсутствует"
+  },
+  {
+    "hanzi": "鱼",
+    "pinyin": "yú",
+    "definition_en": "fish; surname; KangXi radical 195",
+    "stroke_count": 8,
+    "rank": 852,
+    "hsk": 2,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "鱼"
+    ],
+    "translation": "перевод отсутствует",
+    "ru": "перевод отсутствует",
+    "translation_ru": "перевод отсутствует"
+  },
+  {
+    "hanzi": "跑",
+    "pinyin": "pǎo",
+    "definition_en": "run, flee, leave in hurry",
+    "stroke_count": 12,
+    "rank": 864,
+    "hsk": 2,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "跑"
+    ],
+    "translation": "перевод отсутствует",
+    "ru": "перевод отсутствует",
+    "translation_ru": "перевод отсутствует"
+  },
+  {
+    "hanzi": "贵",
+    "pinyin": "guì",
+    "definition_en": "expensive, costly, valuable",
+    "stroke_count": 9,
+    "rank": 873,
+    "hsk": 2,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "贵"
+    ],
+    "translation": "перевод отсутствует",
+    "ru": "перевод отсутствует",
+    "translation_ru": "перевод отсутствует"
+  },
+  {
+    "hanzi": "班",
+    "pinyin": "bān",
+    "definition_en": "class, group, grade; squad; job",
+    "stroke_count": 10,
+    "rank": 884,
+    "hsk": 2,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "班"
+    ],
+    "translation": "перевод отсутствует",
+    "ru": "перевод отсутствует",
+    "translation_ru": "перевод отсутствует"
+  },
+  {
+    "hanzi": "票",
+    "pinyin": "piào",
+    "definition_en": "slip of paper or bamboo; ticket",
+    "stroke_count": 11,
+    "rank": 910,
+    "hsk": 2,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "票"
+    ],
+    "translation": "перевод отсутствует",
+    "ru": "перевод отсутствует",
+    "translation_ru": "перевод отсутствует"
+  },
+  {
+    "hanzi": "睛",
+    "pinyin": "jīng",
+    "definition_en": "eyeball; pupil of eye",
+    "stroke_count": 13,
+    "rank": 934,
+    "hsk": 2,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "睛"
+    ],
+    "translation": "перевод отсутствует",
+    "ru": "перевод отсутствует",
+    "translation_ru": "перевод отсутствует"
+  },
+  {
+    "hanzi": "旅",
+    "pinyin": "lǚ",
+    "definition_en": "trip, journey; travel; traveler",
+    "stroke_count": 10,
+    "rank": 950,
+    "hsk": 2,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "旅"
+    ],
+    "translation": "перевод отсутствует",
+    "ru": "перевод отсутствует",
+    "translation_ru": "перевод отсутствует"
+  },
+  {
+    "hanzi": "笔",
+    "pinyin": "bǐ",
+    "definition_en": "writing brush; write; stroke",
+    "stroke_count": 10,
+    "rank": 956,
+    "hsk": 2,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "笔"
+    ],
+    "translation": "перевод отсутствует",
+    "ru": "перевод отсутствует",
+    "translation_ru": "перевод отсутствует"
+  },
+  {
+    "hanzi": "卖",
+    "pinyin": "mài",
+    "definition_en": "sell; betray; show off",
+    "stroke_count": 8,
+    "rank": 974,
+    "hsk": 2,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "卖"
+    ],
+    "translation": "перевод отсутствует",
+    "ru": "перевод отсутствует",
+    "translation_ru": "перевод отсутствует"
+  },
+  {
+    "hanzi": "旁",
+    "pinyin": "páng",
+    "definition_en": "side; by side, close by, near",
+    "stroke_count": 10,
+    "rank": 981,
+    "hsk": 2,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "旁"
+    ],
+    "translation": "перевод отсутствует",
+    "ru": "перевод отсутствует",
+    "translation_ru": "перевод отсутствует"
+  },
+  {
+    "hanzi": "阴",
+    "pinyin": "yīn",
+    "definition_en": "пасмурный; инь; тень",
+    "stroke_count": 6,
+    "rank": 987,
+    "hsk": 2,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "阴"
+    ],
+    "translation": "перевод отсутствует",
+    "ru": "пасмурный; инь; тень",
+    "translation_ru": "пасмурный; инь; тень"
+  },
+  {
+    "hanzi": "跳",
+    "pinyin": "tiào",
+    "definition_en": "jump, leap, vault, bounce; dance",
+    "stroke_count": 13,
+    "rank": 999,
+    "hsk": 2,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "跳"
+    ],
+    "translation": "перевод отсутствует",
+    "ru": "перевод отсутствует",
+    "translation_ru": "перевод отсутствует"
+  },
+  {
+    "hanzi": "雪",
+    "pinyin": "xuě",
+    "definition_en": "snow; wipe away shame, avenge",
+    "stroke_count": 11,
+    "rank": 1003,
+    "hsk": 2,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "雪"
+    ],
+    "translation": "перевод отсутствует",
+    "ru": "перевод отсутствует",
+    "translation_ru": "перевод отсутствует"
+  },
+  {
+    "hanzi": "肉",
+    "pinyin": "ròu",
+    "definition_en": "flesh; meat; KangXi radical 130",
+    "stroke_count": 6,
+    "rank": 1009,
+    "hsk": 2,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "肉"
+    ],
+    "translation": "перевод отсутствует",
+    "ru": "перевод отсутствует",
+    "translation_ru": "перевод отсутствует"
+  },
+  {
+    "hanzi": "馆",
+    "pinyin": "guǎn",
+    "definition_en": "public building",
+    "stroke_count": 11,
+    "rank": 1011,
+    "hsk": 2,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "馆"
+    ],
+    "translation": "перевод отсутствует",
+    "ru": "перевод отсутствует",
+    "translation_ru": "перевод отсутствует"
+  },
+  {
+    "hanzi": "牛",
+    "pinyin": "niú",
+    "definition_en": "cow, ox, bull; KangXi radical93",
+    "stroke_count": 4,
+    "rank": 1018,
+    "hsk": 2,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "牛"
+    ],
+    "translation": "перевод отсутствует",
+    "ru": "перевод отсутствует",
+    "translation_ru": "перевод отсутствует"
+  },
+  {
+    "hanzi": "纸",
+    "pinyin": "zhǐ",
+    "definition_en": "paper",
+    "stroke_count": 7,
+    "rank": 1020,
+    "hsk": 2,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "纸"
+    ],
+    "translation": "перевод отсутствует",
+    "ru": "перевод отсутствует",
+    "translation_ru": "перевод отсутствует"
+  },
+  {
+    "hanzi": "歌",
+    "pinyin": "gē",
+    "definition_en": "song, lyrics; sing, chant; praise",
+    "stroke_count": 14,
+    "rank": 1040,
+    "hsk": 2,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "歌"
+    ],
+    "translation": "перевод отсутствует",
+    "ru": "перевод отсутствует",
+    "translation_ru": "перевод отсутствует"
+  },
+  {
+    "hanzi": "床",
+    "pinyin": "chuáng",
+    "definition_en": "bed, couch; framework, chassis",
+    "stroke_count": 7,
+    "rank": 1068,
+    "hsk": 2,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "床"
+    ],
+    "translation": "перевод отсутствует",
+    "ru": "перевод отсутствует",
+    "translation_ru": "перевод отсутствует"
+  },
+  {
+    "hanzi": "玩",
+    "pinyin": "wán",
+    "definition_en": "play with, joke, enjoy",
+    "stroke_count": 8,
+    "rank": 1072,
+    "hsk": 2,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "玩"
+    ],
+    "translation": "перевод отсутствует",
+    "ru": "перевод отсутствует",
+    "translation_ru": "перевод отсутствует"
+  },
+  {
+    "hanzi": "妻",
+    "pinyin": "qī",
+    "definition_en": "wife",
+    "stroke_count": 8,
+    "rank": 1076,
+    "hsk": 2,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "妻"
+    ],
+    "translation": "перевод отсутствует",
+    "ru": "перевод отсутствует",
+    "translation_ru": "перевод отсутствует"
+  },
+  {
+    "hanzi": "休",
+    "pinyin": "xiū",
+    "definition_en": "rest, stop; retire; do not!",
+    "stroke_count": 6,
+    "rank": 1082,
+    "hsk": 2,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "休"
+    ],
+    "translation": "перевод отсутствует",
+    "ru": "перевод отсутствует",
+    "translation_ru": "перевод отсутствует"
+  },
+  {
+    "hanzi": "舞",
+    "pinyin": "wǔ",
+    "definition_en": "dance, posture, prance; brandish",
+    "stroke_count": 14,
+    "rank": 1144,
+    "hsk": 2,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "舞"
+    ],
+    "translation": "перевод отсутствует",
+    "ru": "перевод отсутствует",
+    "translation_ru": "перевод отсутствует"
+  },
+  {
+    "hanzi": "姓",
+    "pinyin": "xìng",
+    "definition_en": "фамилия",
+    "stroke_count": 8,
+    "rank": 1149,
+    "hsk": 2,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "姓"
+    ],
+    "translation": "перевод отсутствует",
+    "ru": "фамилия",
+    "translation_ru": "фамилия"
+  },
+  {
+    "hanzi": "妹",
+    "pinyin": "mèi",
+    "definition_en": "younger sister",
+    "stroke_count": 8,
+    "rank": 1185,
+    "hsk": 2,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "妹"
+    ],
+    "translation": "перевод отсутствует",
+    "ru": "перевод отсутствует",
+    "translation_ru": "перевод отсутствует"
+  },
+  {
+    "hanzi": "汽",
+    "pinyin": "qì",
+    "definition_en": "steam, vapor, gas",
+    "stroke_count": 7,
+    "rank": 1200,
+    "hsk": 2,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "汽"
+    ],
+    "translation": "перевод отсутствует",
+    "ru": "перевод отсутствует",
+    "translation_ru": "перевод отсутствует"
+  },
+  {
+    "hanzi": "课",
+    "pinyin": "kè",
+    "definition_en": "lesson; course; classwork",
+    "stroke_count": 10,
+    "rank": 1208,
+    "hsk": 2,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "课"
+    ],
+    "translation": "перевод отсутствует",
+    "ru": "перевод отсутствует",
+    "translation_ru": "перевод отсутствует"
+  },
+  {
+    "hanzi": "懂",
+    "pinyin": "dǒng",
+    "definition_en": "understand, comprehend",
+    "stroke_count": 15,
+    "rank": 1211,
+    "hsk": 2,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "懂"
+    ],
+    "translation": "перевод отсутствует",
+    "ru": "перевод отсутствует",
+    "translation_ru": "перевод отсутствует"
+  },
+  {
+    "hanzi": "绍",
+    "pinyin": "shào",
+    "definition_en": "continue, carry on; join",
+    "stroke_count": 8,
+    "rank": 1234,
+    "hsk": 2,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "绍"
+    ],
+    "translation": "перевод отсутствует",
+    "ru": "перевод отсутствует",
+    "translation_ru": "перевод отсутствует"
+  },
+  {
+    "hanzi": "丈",
+    "pinyin": "zhàng",
+    "definition_en": "unit of length equal 3.3 meters; gentleman, man, husband",
+    "stroke_count": 3,
+    "rank": 1242,
+    "hsk": 2,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "丈"
+    ],
+    "translation": "перевод отсутствует",
+    "ru": "перевод отсутствует",
+    "translation_ru": "перевод отсутствует"
+  },
+  {
+    "hanzi": "洗",
+    "pinyin": "xǐ",
+    "definition_en": "wash, rinse; clean, purify",
+    "stroke_count": 9,
+    "rank": 1247,
+    "hsk": 2,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "洗"
+    ],
+    "translation": "перевод отсутствует",
+    "ru": "перевод отсутствует",
+    "translation_ru": "перевод отсутствует"
+  },
+  {
+    "hanzi": "唱",
+    "pinyin": "chàng",
+    "definition_en": "sing, chant, call; ditty, song",
+    "stroke_count": 11,
+    "rank": 1252,
+    "hsk": 2,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "唱"
+    ],
+    "translation": "перевод отсутствует",
+    "ru": "перевод отсутствует",
+    "translation_ru": "перевод отсутствует"
+  },
+  {
+    "hanzi": "奶",
+    "pinyin": "nǎi",
+    "definition_en": "молоко",
+    "stroke_count": 5,
+    "rank": 1278,
+    "hsk": 2,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "奶"
+    ],
+    "translation": "перевод отсутствует",
+    "ru": "молоко",
+    "translation_ru": "молоко"
+  },
+  {
+    "hanzi": "宜",
+    "pinyin": "yí",
+    "definition_en": "suitable, right, fitting, proper",
+    "stroke_count": 8,
+    "rank": 1290,
+    "hsk": 2,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "宜"
+    ],
+    "translation": "перевод отсутствует",
+    "ru": "перевод отсутствует",
+    "translation_ru": "перевод отсутствует"
+  },
+  {
+    "hanzi": "累",
+    "pinyin": "lèi",
+    "definition_en": "tired; implicate, involve; bother",
+    "stroke_count": 11,
+    "rank": 1323,
+    "hsk": 2,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "累"
+    ],
+    "translation": "перевод отсутствует",
+    "ru": "перевод отсутствует",
+    "translation_ru": "перевод отсутствует"
+  },
+  {
+    "hanzi": "羊",
+    "pinyin": "yáng",
+    "definition_en": "sheep, goat; KangXi radical 123",
+    "stroke_count": 6,
+    "rank": 1337,
+    "hsk": 2,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "羊"
+    ],
+    "translation": "перевод отсутствует",
+    "ru": "перевод отсутствует",
+    "translation_ru": "перевод отсутствует"
+  },
+  {
+    "hanzi": "零",
+    "pinyin": "líng",
+    "definition_en": "zero; fragment, fraction",
+    "stroke_count": 13,
+    "rank": 1342,
+    "hsk": 2,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "零"
+    ],
+    "translation": "перевод отсутствует",
+    "ru": "перевод отсутствует",
+    "translation_ru": "перевод отсутствует"
+  },
+  {
+    "hanzi": "蛋",
+    "pinyin": "dàn",
+    "definition_en": "eggs; term of abuse",
+    "stroke_count": 11,
+    "rank": 1387,
+    "hsk": 2,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "蛋"
+    ],
+    "translation": "перевод отсутствует",
+    "ru": "перевод отсутствует",
+    "translation_ru": "перевод отсутствует"
+  },
+  {
+    "hanzi": "鸡",
+    "pinyin": "jī",
+    "definition_en": "chicken",
+    "stroke_count": 7,
+    "rank": 1391,
+    "hsk": 2,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "鸡"
+    ],
+    "translation": "перевод отсутствует",
+    "ru": "перевод отсутствует",
+    "translation_ru": "перевод отсутствует"
+  },
+  {
+    "hanzi": "宾",
+    "pinyin": "bīn",
+    "definition_en": "guest, visitor; surname; submit",
+    "stroke_count": 10,
+    "rank": 1534,
+    "hsk": 2,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "宾"
+    ],
+    "translation": "перевод отсутствует",
+    "ru": "перевод отсутствует",
+    "translation_ru": "перевод отсутствует"
+  },
+  {
+    "hanzi": "颜",
+    "pinyin": "yán",
+    "definition_en": "face, facial appearance",
+    "stroke_count": 15,
+    "rank": 1545,
+    "hsk": 2,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "颜"
+    ],
+    "translation": "перевод отсутствует",
+    "ru": "перевод отсутствует",
+    "translation_ru": "перевод отсутствует"
+  },
+  {
+    "hanzi": "瓜",
+    "pinyin": "guā",
+    "definition_en": "melon, gourd, cucumber; rad. 97",
+    "stroke_count": 5,
+    "rank": 1827,
+    "hsk": 2,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "瓜"
+    ],
+    "translation": "перевод отсутствует",
+    "ru": "перевод отсутствует",
+    "translation_ru": "перевод отсутствует"
+  },
+  {
+    "hanzi": "晴",
+    "pinyin": "qíng",
+    "definition_en": "clear weather, fine weather",
+    "stroke_count": 12,
+    "rank": 1968,
+    "hsk": 2,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "晴"
+    ],
+    "translation": "перевод отсутствует",
+    "ru": "перевод отсутствует",
+    "translation_ru": "перевод отсутствует"
+  },
+  {
+    "hanzi": "啡",
+    "pinyin": "fēi",
+    "definition_en": "morphine; coffee",
+    "stroke_count": 11,
+    "rank": 2326,
+    "hsk": 2,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "啡"
+    ],
+    "translation": "перевод отсутствует",
+    "ru": "перевод отсутствует",
+    "translation_ru": "перевод отсутствует"
+  },
+  {
+    "hanzi": "篮",
+    "pinyin": "lán",
+    "definition_en": "basket",
+    "stroke_count": 16,
+    "rank": 2357,
+    "hsk": 2,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "篮"
+    ],
+    "translation": "перевод отсутствует",
+    "ru": "перевод отсутствует",
+    "translation_ru": "перевод отсутствует"
+  },
+  {
+    "hanzi": "咖",
+    "pinyin": "kā",
+    "definition_en": "coffee; a phonetic",
+    "stroke_count": 8,
+    "rank": 2379,
+    "hsk": 2,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "咖"
+    ],
+    "translation": "перевод отсутствует",
+    "ru": "перевод отсутствует",
+    "translation_ru": "перевод отсутствует"
+  },
+  {
+    "hanzi": "踢",
+    "pinyin": "tī",
+    "definition_en": "kick",
+    "stroke_count": 15,
+    "rank": 2444,
+    "hsk": 2,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "踢"
+    ],
+    "translation": "перевод отсутствует",
+    "ru": "перевод отсутствует",
+    "translation_ru": "перевод отсутствует"
+  },
+  {
+    "hanzi": "泳",
+    "pinyin": "yǒng",
+    "definition_en": "dive; swim",
+    "stroke_count": 8,
+    "rank": 2607,
+    "hsk": 2,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "泳"
+    ],
+    "translation": "перевод отсутствует",
+    "ru": "перевод отсутствует",
+    "translation_ru": "перевод отсутствует"
+  },
+  {
+    "hanzi": "铅",
+    "pinyin": "qiān",
+    "definition_en": "lead",
+    "stroke_count": 10,
+    "rank": 2641,
+    "hsk": 2,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "铅"
+    ],
+    "translation": "перевод отсутствует",
+    "ru": "перевод отсутствует",
+    "translation_ru": "перевод отсутствует"
+  }
+]

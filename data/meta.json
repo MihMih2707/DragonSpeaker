@@ -1,0 +1,26 @@
+{
+  "name": "DragonSpeaker Characters DB",
+  "schema": "v1",
+  "updated": "2025-12-19",
+  "fields": [
+    "hanzi",
+    "pinyin",
+    "ru",
+    "hsk",
+    "kind",
+    "tokens"
+  ],
+  "levels": [
+    "hsk1",
+    "hsk2",
+    "hsk3",
+    "hsk4",
+    "hsk5",
+    "hsk6"
+  ],
+  "datasets": [
+    "hanzi3000",
+    "hanzi10000"
+  ],
+  "hanzi3000_note": "3000-символьный список (официальная таблица, 2013, 二级字表)"
+}

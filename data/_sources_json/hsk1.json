@@ -1,0 +1,2612 @@
+[
+  {
+    "hanzi": "的",
+    "pinyin": "de",
+    "definition_en": "possessive, adjectival suffix",
+    "stroke_count": 8,
+    "rank": 1,
+    "hsk": 1,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "的"
+    ],
+    "ru": "значение (англ.): possessive, adjectival suffix",
+    "translation_ru": "значение (англ.): possessive, adjectival suffix"
+  },
+  {
+    "hanzi": "一",
+    "pinyin": "yī",
+    "definition_en": "one; a, an; alone",
+    "stroke_count": 1,
+    "rank": 2,
+    "hsk": 1,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "一"
+    ],
+    "ru": "значение (англ.): one; a, an; alone",
+    "translation_ru": "значение (англ.): one; a, an; alone"
+  },
+  {
+    "hanzi": "是",
+    "pinyin": "shì",
+    "definition_en": "indeed, yes, right; to be; demonstrative pronoun, this, that",
+    "stroke_count": 9,
+    "rank": 3,
+    "hsk": 1,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "是"
+    ],
+    "ru": "значение (англ.): indeed, yes, right; to be; demonstrative pronoun, this, that",
+    "translation_ru": "значение (англ.): indeed, yes, right; to be; demonstrative pronoun, this, that"
+  },
+  {
+    "hanzi": "不",
+    "pinyin": "bù",
+    "definition_en": "no, not; un-; negative prefix",
+    "stroke_count": 4,
+    "rank": 4,
+    "hsk": 1,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "不"
+    ],
+    "ru": "значение (англ.): no, not; un-; negative prefix",
+    "translation_ru": "значение (англ.): no, not; un-; negative prefix"
+  },
+  {
+    "hanzi": "了",
+    "pinyin": "le",
+    "definition_en": "to finish; particle of completed action",
+    "stroke_count": 2,
+    "rank": 5,
+    "hsk": 1,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "了"
+    ],
+    "ru": "значение (англ.): to finish; particle of completed action",
+    "translation_ru": "значение (англ.): to finish; particle of completed action"
+  },
+  {
+    "hanzi": "在",
+    "pinyin": "zài",
+    "definition_en": "be at, in, on; consist in, rest",
+    "stroke_count": 6,
+    "rank": 6,
+    "hsk": 1,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "在"
+    ],
+    "ru": "значение (англ.): be at, in, on; consist in, rest",
+    "translation_ru": "значение (англ.): be at, in, on; consist in, rest"
+  },
+  {
+    "hanzi": "人",
+    "pinyin": "rén",
+    "definition_en": "man; people; mankind; someone else",
+    "stroke_count": 2,
+    "rank": 7,
+    "hsk": 1,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "人"
+    ],
+    "ru": "значение (англ.): man; people; mankind; someone else",
+    "translation_ru": "значение (англ.): man; people; mankind; someone else"
+  },
+  {
+    "hanzi": "有",
+    "pinyin": "yǒu",
+    "definition_en": "have, own, possess; exist",
+    "stroke_count": 6,
+    "rank": 8,
+    "hsk": 1,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "有"
+    ],
+    "ru": "значение (англ.): have, own, possess; exist",
+    "translation_ru": "значение (англ.): have, own, possess; exist"
+  },
+  {
+    "hanzi": "我",
+    "pinyin": "wǒ",
+    "definition_en": "our, us, i, me, my, we",
+    "stroke_count": 7,
+    "rank": 9,
+    "hsk": 1,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "我"
+    ],
+    "ru": "значение (англ.): our, us, i, me, my, we",
+    "translation_ru": "значение (англ.): our, us, i, me, my, we"
+  },
+  {
+    "hanzi": "他",
+    "pinyin": "tā",
+    "definition_en": "other, another; he, she, it",
+    "stroke_count": 5,
+    "rank": 10,
+    "hsk": 1,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "他"
+    ],
+    "ru": "значение (англ.): other, another; he, she, it",
+    "translation_ru": "значение (англ.): other, another; he, she, it"
+  },
+  {
+    "hanzi": "这",
+    "pinyin": "zhè",
+    "definition_en": "this, the, here",
+    "stroke_count": 7,
+    "rank": 11,
+    "hsk": 1,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "这"
+    ],
+    "ru": "значение (англ.): this, the, here",
+    "translation_ru": "значение (англ.): this, the, here"
+  },
+  {
+    "hanzi": "个",
+    "pinyin": "gè",
+    "definition_en": "numerary adjunct, piece; single",
+    "stroke_count": 3,
+    "rank": 12,
+    "hsk": 1,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "个"
+    ],
+    "ru": "значение (англ.): numerary adjunct, piece; single",
+    "translation_ru": "значение (англ.): numerary adjunct, piece; single"
+  },
+  {
+    "hanzi": "们",
+    "pinyin": "men",
+    "definition_en": "adjunct pronoun indicate plural",
+    "stroke_count": 5,
+    "rank": 13,
+    "hsk": 1,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "们"
+    ],
+    "ru": "значение (англ.): adjunct pronoun indicate plural",
+    "translation_ru": "значение (англ.): adjunct pronoun indicate plural"
+  },
+  {
+    "hanzi": "中",
+    "pinyin": "zhōng",
+    "definition_en": "central; center, middle; in the midst of; hit (target); attain",
+    "stroke_count": 4,
+    "rank": 14,
+    "hsk": 1,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "中"
+    ],
+    "ru": "значение (англ.): central; center, middle; in the midst of; hit (target); attain",
+    "translation_ru": "значение (англ.): central; center, middle; in the midst of; hit (target); attain"
+  },
+  {
+    "hanzi": "来",
+    "pinyin": "lái",
+    "definition_en": "come, coming; return, returning",
+    "stroke_count": 7,
+    "rank": 15,
+    "hsk": 1,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "来"
+    ],
+    "ru": "значение (англ.): come, coming; return, returning",
+    "translation_ru": "значение (англ.): come, coming; return, returning"
+  },
+  {
+    "hanzi": "上",
+    "pinyin": "shàng",
+    "definition_en": "top; superior, highest; go up, send up",
+    "stroke_count": 3,
+    "rank": 16,
+    "hsk": 1,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "上"
+    ],
+    "ru": "значение (англ.): top; superior, highest; go up, send up",
+    "translation_ru": "значение (англ.): top; superior, highest; go up, send up"
+  },
+  {
+    "hanzi": "大",
+    "pinyin": "dà",
+    "definition_en": "big, great, vast, large, high",
+    "stroke_count": 3,
+    "rank": 17,
+    "hsk": 1,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "大"
+    ],
+    "ru": "значение (англ.): big, great, vast, large, high",
+    "translation_ru": "значение (англ.): big, great, vast, large, high"
+  },
+  {
+    "hanzi": "和",
+    "pinyin": "hé",
+    "definition_en": "harmony, peace; peaceful, calm",
+    "stroke_count": 8,
+    "rank": 19,
+    "hsk": 1,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "和"
+    ],
+    "ru": "значение (англ.): harmony, peace; peaceful, calm",
+    "translation_ru": "значение (англ.): harmony, peace; peaceful, calm"
+  },
+  {
+    "hanzi": "国",
+    "pinyin": "guó",
+    "definition_en": "nation, country, nation-state",
+    "stroke_count": 8,
+    "rank": 20,
+    "hsk": 1,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "国"
+    ],
+    "ru": "значение (англ.): nation, country, nation-state",
+    "translation_ru": "значение (англ.): nation, country, nation-state"
+  },
+  {
+    "hanzi": "说",
+    "pinyin": "shuō",
+    "definition_en": "speak, say, talk; scold, upbraid",
+    "stroke_count": 9,
+    "rank": 24,
+    "hsk": 1,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "说"
+    ],
+    "ru": "значение (англ.): speak, say, talk; scold, upbraid",
+    "translation_ru": "значение (англ.): speak, say, talk; scold, upbraid"
+  },
+  {
+    "hanzi": "时",
+    "pinyin": "shí",
+    "definition_en": "time, season; era, age, period",
+    "stroke_count": 7,
+    "rank": 25,
+    "hsk": 1,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "时"
+    ],
+    "ru": "значение (англ.): time, season; era, age, period",
+    "translation_ru": "значение (англ.): time, season; era, age, period"
+  },
+  {
+    "hanzi": "出",
+    "pinyin": "chū",
+    "definition_en": "go out, send out; stand; produce",
+    "stroke_count": 5,
+    "rank": 28,
+    "hsk": 1,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "出"
+    ],
+    "ru": "значение (англ.): go out, send out; stand; produce",
+    "translation_ru": "значение (англ.): go out, send out; stand; produce"
+  },
+  {
+    "hanzi": "会",
+    "pinyin": "huì",
+    "definition_en": "assemble, meet together; meeting",
+    "stroke_count": 6,
+    "rank": 29,
+    "hsk": 1,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "会"
+    ],
+    "ru": "значение (англ.): assemble, meet together; meeting",
+    "translation_ru": "значение (англ.): assemble, meet together; meeting"
+  },
+  {
+    "hanzi": "你",
+    "pinyin": "nǐ",
+    "definition_en": "you, second person pronoun",
+    "stroke_count": 7,
+    "rank": 32,
+    "hsk": 1,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "你"
+    ],
+    "ru": "значение (англ.): you, second person pronoun",
+    "translation_ru": "значение (англ.): you, second person pronoun"
+  },
+  {
+    "hanzi": "对",
+    "pinyin": "duì",
+    "definition_en": "correct, right; facing, opposed",
+    "stroke_count": 5,
+    "rank": 33,
+    "hsk": 1,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "对"
+    ],
+    "ru": "значение (англ.): correct, right; facing, opposed",
+    "translation_ru": "значение (англ.): correct, right; facing, opposed"
+  },
+  {
+    "hanzi": "生",
+    "pinyin": "shēng",
+    "definition_en": "life, living, lifetime; birth",
+    "stroke_count": 5,
+    "rank": 34,
+    "hsk": 1,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "生"
+    ],
+    "ru": "значение (англ.): life, living, lifetime; birth",
+    "translation_ru": "значение (англ.): life, living, lifetime; birth"
+  },
+  {
+    "hanzi": "能",
+    "pinyin": "néng",
+    "definition_en": "to be able; can, permitted to; ability",
+    "stroke_count": 10,
+    "rank": 35,
+    "hsk": 1,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "能"
+    ],
+    "ru": "значение (англ.): to be able; can, permitted to; ability",
+    "translation_ru": "значение (англ.): to be able; can, permitted to; ability"
+  },
+  {
+    "hanzi": "子",
+    "pinyin": "zi",
+    "definition_en": "offspring, child; fruit, seed of; 1st terrestrial branch",
+    "stroke_count": 3,
+    "rank": 37,
+    "hsk": 1,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "子"
+    ],
+    "ru": "значение (англ.): offspring, child; fruit, seed of; 1st terrestrial branch",
+    "translation_ru": "значение (англ.): offspring, child; fruit, seed of; 1st terrestrial branch"
+  },
+  {
+    "hanzi": "那",
+    "pinyin": "nà",
+    "definition_en": "that, that one, those",
+    "stroke_count": 6,
+    "rank": 38,
+    "hsk": 1,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "那"
+    ],
+    "ru": "значение (англ.): that, that one, those",
+    "translation_ru": "значение (англ.): that, that one, those"
+  },
+  {
+    "hanzi": "下",
+    "pinyin": "xià",
+    "definition_en": "under, underneath, below; down; inferior; bring down",
+    "stroke_count": 3,
+    "rank": 42,
+    "hsk": 1,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "下"
+    ],
+    "ru": "значение (англ.): under, underneath, below; down; inferior; bring down",
+    "translation_ru": "значение (англ.): under, underneath, below; down; inferior; bring down"
+  },
+  {
+    "hanzi": "年",
+    "pinyin": "nián",
+    "definition_en": null,
+    "stroke_count": 6,
+    "rank": 45,
+    "hsk": 1,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "年"
+    ],
+    "ru": "перевод отсутствует",
+    "translation_ru": "перевод отсутствует"
+  },
+  {
+    "hanzi": "后",
+    "pinyin": "hòu",
+    "definition_en": "queen, empress, sovereign; (simp. for",
+    "stroke_count": 6,
+    "rank": 48,
+    "hsk": 1,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "后"
+    ],
+    "ru": "значение (англ.): queen, empress, sovereign; (simp. for",
+    "translation_ru": "значение (англ.): queen, empress, sovereign; (simp. for"
+  },
+  {
+    "hanzi": "作",
+    "pinyin": "zuò",
+    "definition_en": "make; work; compose, write; act, perform",
+    "stroke_count": 7,
+    "rank": 49,
+    "hsk": 1,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "作"
+    ],
+    "ru": "значение (англ.): make; work; compose, write; act, perform",
+    "translation_ru": "значение (англ.): make; work; compose, write; act, perform"
+  },
+  {
+    "hanzi": "里",
+    "pinyin": "lǐ",
+    "definition_en": "unit of distance; village; lane",
+    "stroke_count": 7,
+    "rank": 50,
+    "hsk": 1,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "里"
+    ],
+    "ru": "значение (англ.): unit of distance; village; lane",
+    "translation_ru": "значение (англ.): unit of distance; village; lane"
+  },
+  {
+    "hanzi": "家",
+    "pinyin": "jiā",
+    "definition_en": "house, home, residence; family",
+    "stroke_count": 10,
+    "rank": 56,
+    "hsk": 1,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "家"
+    ],
+    "ru": "значение (англ.): house, home, residence; family",
+    "translation_ru": "значение (англ.): house, home, residence; family"
+  },
+  {
+    "hanzi": "多",
+    "pinyin": "duō",
+    "definition_en": "much, many; more than, over",
+    "stroke_count": 6,
+    "rank": 61,
+    "hsk": 1,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "多"
+    ],
+    "ru": "значение (англ.): much, many; more than, over",
+    "translation_ru": "значение (англ.): much, many; more than, over"
+  },
+  {
+    "hanzi": "么",
+    "pinyin": "me",
+    "definition_en": "interrogative particle; repetition of a tune small; tender",
+    "stroke_count": 3,
+    "rank": 63,
+    "hsk": 1,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "么"
+    ],
+    "ru": "значение (англ.): interrogative particle; repetition of a tune small; tender",
+    "translation_ru": "значение (англ.): interrogative particle; repetition of a tune small; tender"
+  },
+  {
+    "hanzi": "去",
+    "pinyin": "qù",
+    "definition_en": "go away, leave, depart",
+    "stroke_count": 5,
+    "rank": 64,
+    "hsk": 1,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "去"
+    ],
+    "ru": "значение (англ.): go away, leave, depart",
+    "translation_ru": "значение (англ.): go away, leave, depart"
+  },
+  {
+    "hanzi": "学",
+    "pinyin": "xué",
+    "definition_en": "learning, knowledge; school",
+    "stroke_count": 8,
+    "rank": 66,
+    "hsk": 1,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "学"
+    ],
+    "ru": "значение (англ.): learning, knowledge; school",
+    "translation_ru": "значение (англ.): learning, knowledge; school"
+  },
+  {
+    "hanzi": "都",
+    "pinyin": "dōu",
+    "definition_en": "metropolis, capital; all, the whole; elegant, refined",
+    "stroke_count": 10,
+    "rank": 68,
+    "hsk": 1,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "都"
+    ],
+    "ru": "значение (англ.): metropolis, capital; all, the whole; elegant, refined",
+    "translation_ru": "значение (англ.): metropolis, capital; all, the whole; elegant, refined"
+  },
+  {
+    "hanzi": "同",
+    "pinyin": "tóng",
+    "definition_en": "same, similar; together with",
+    "stroke_count": 6,
+    "rank": 69,
+    "hsk": 1,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "同"
+    ],
+    "ru": "значение (англ.): same, similar; together with",
+    "translation_ru": "значение (англ.): same, similar; together with"
+  },
+  {
+    "hanzi": "现",
+    "pinyin": "xiàn",
+    "definition_en": "appear, manifest, become visible",
+    "stroke_count": 8,
+    "rank": 70,
+    "hsk": 1,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "现"
+    ],
+    "ru": "значение (англ.): appear, manifest, become visible",
+    "translation_ru": "значение (англ.): appear, manifest, become visible"
+  },
+  {
+    "hanzi": "没",
+    "pinyin": "méi",
+    "definition_en": "not, have not, none; drown, sink",
+    "stroke_count": 7,
+    "rank": 72,
+    "hsk": 1,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "没"
+    ],
+    "ru": "значение (англ.): not, have not, none; drown, sink",
+    "translation_ru": "значение (англ.): not, have not, none; drown, sink"
+  },
+  {
+    "hanzi": "面",
+    "pinyin": "miàn",
+    "definition_en": "face; surface; plane; side, dimension",
+    "stroke_count": 9,
+    "rank": 74,
+    "hsk": 1,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "面"
+    ],
+    "ru": "значение (англ.): face; surface; plane; side, dimension",
+    "translation_ru": "значение (англ.): face; surface; plane; side, dimension"
+  },
+  {
+    "hanzi": "起",
+    "pinyin": "qǐ",
+    "definition_en": "rise, stand up; go up; begin",
+    "stroke_count": 10,
+    "rank": 75,
+    "hsk": 1,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "起"
+    ],
+    "ru": "значение (англ.): rise, stand up; go up; begin",
+    "translation_ru": "значение (англ.): rise, stand up; go up; begin"
+  },
+  {
+    "hanzi": "看",
+    "pinyin": "kàn",
+    "definition_en": "look, see; examine, scrutinize",
+    "stroke_count": 9,
+    "rank": 76,
+    "hsk": 1,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "看"
+    ],
+    "ru": "значение (англ.): look, see; examine, scrutinize",
+    "translation_ru": "значение (англ.): look, see; examine, scrutinize"
+  },
+  {
+    "hanzi": "天",
+    "pinyin": "tiān",
+    "definition_en": "sky, heaven; god, celestial",
+    "stroke_count": 4,
+    "rank": 78,
+    "hsk": 1,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "天"
+    ],
+    "ru": "значение (англ.): sky, heaven; god, celestial",
+    "translation_ru": "значение (англ.): sky, heaven; god, celestial"
+  },
+  {
+    "hanzi": "分",
+    "pinyin": "fēn",
+    "definition_en": "divide; small unit of time etc.",
+    "stroke_count": 4,
+    "rank": 79,
+    "hsk": 1,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "分"
+    ],
+    "ru": "значение (англ.): divide; small unit of time etc.",
+    "translation_ru": "значение (англ.): divide; small unit of time etc."
+  },
+  {
+    "hanzi": "好",
+    "pinyin": "hǎo",
+    "definition_en": "good, excellent, fine; well",
+    "stroke_count": 6,
+    "rank": 82,
+    "hsk": 1,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "好"
+    ],
+    "ru": "значение (англ.): good, excellent, fine; well",
+    "translation_ru": "значение (англ.): good, excellent, fine; well"
+  },
+  {
+    "hanzi": "小",
+    "pinyin": "xiǎo",
+    "definition_en": "small, tiny, insignificant",
+    "stroke_count": 3,
+    "rank": 83,
+    "hsk": 1,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "小"
+    ],
+    "ru": "значение (англ.): small, tiny, insignificant",
+    "translation_ru": "значение (англ.): small, tiny, insignificant"
+  },
+  {
+    "hanzi": "些",
+    "pinyin": "xiē",
+    "definition_en": "little, few; rather, somewhat",
+    "stroke_count": 8,
+    "rank": 86,
+    "hsk": 1,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "些"
+    ],
+    "ru": "значение (англ.): little, few; rather, somewhat",
+    "translation_ru": "значение (англ.): little, few; rather, somewhat"
+  },
+  {
+    "hanzi": "样",
+    "pinyin": "yàng",
+    "definition_en": "shape, form, pattern, style",
+    "stroke_count": 10,
+    "rank": 88,
+    "hsk": 1,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "样"
+    ],
+    "ru": "значение (англ.): shape, form, pattern, style",
+    "translation_ru": "значение (англ.): shape, form, pattern, style"
+  },
+  {
+    "hanzi": "她",
+    "pinyin": "tā",
+    "definition_en": "she, her",
+    "stroke_count": 6,
+    "rank": 91,
+    "hsk": 1,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "她"
+    ],
+    "ru": "значение (англ.): she, her",
+    "translation_ru": "значение (англ.): she, her"
+  },
+  {
+    "hanzi": "本",
+    "pinyin": "běn",
+    "definition_en": "root, origin, source; basis",
+    "stroke_count": 5,
+    "rank": 92,
+    "hsk": 1,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "本"
+    ],
+    "ru": "значение (англ.): root, origin, source; basis",
+    "translation_ru": "значение (англ.): root, origin, source; basis"
+  },
+  {
+    "hanzi": "前",
+    "pinyin": "qián",
+    "definition_en": "in front, forward; preceding",
+    "stroke_count": 9,
+    "rank": 93,
+    "hsk": 1,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "前"
+    ],
+    "ru": "значение (англ.): in front, forward; preceding",
+    "translation_ru": "значение (англ.): in front, forward; preceding"
+  },
+  {
+    "hanzi": "开",
+    "pinyin": "kāi",
+    "definition_en": "open; initiate, begin, start",
+    "stroke_count": 4,
+    "rank": 94,
+    "hsk": 1,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "开"
+    ],
+    "ru": "значение (англ.): open; initiate, begin, start",
+    "translation_ru": "значение (англ.): open; initiate, begin, start"
+  },
+  {
+    "hanzi": "想",
+    "pinyin": "xiǎng",
+    "definition_en": "think, speculate, plan, consider",
+    "stroke_count": 13,
+    "rank": 99,
+    "hsk": 1,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "想"
+    ],
+    "ru": "значение (англ.): think, speculate, plan, consider",
+    "translation_ru": "значение (англ.): think, speculate, plan, consider"
+  },
+  {
+    "hanzi": "机",
+    "pinyin": "jī",
+    "definition_en": "desk; machine; moment",
+    "stroke_count": 6,
+    "rank": 111,
+    "hsk": 1,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "机"
+    ],
+    "ru": "значение (англ.): desk; machine; moment",
+    "translation_ru": "значение (англ.): desk; machine; moment"
+  },
+  {
+    "hanzi": "十",
+    "pinyin": "shí",
+    "definition_en": "ten, tenth; complete; perfect",
+    "stroke_count": 2,
+    "rank": 112,
+    "hsk": 1,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "十"
+    ],
+    "ru": "значение (англ.): ten, tenth; complete; perfect",
+    "translation_ru": "значение (англ.): ten, tenth; complete; perfect"
+  },
+  {
+    "hanzi": "工",
+    "pinyin": "gōng",
+    "definition_en": "labor, work; worker, laborer",
+    "stroke_count": 3,
+    "rank": 118,
+    "hsk": 1,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "工"
+    ],
+    "ru": "значение (англ.): labor, work; worker, laborer",
+    "translation_ru": "значение (англ.): labor, work; worker, laborer"
+  },
+  {
+    "hanzi": "明",
+    "pinyin": "míng",
+    "definition_en": "bright, light, brilliant; clear",
+    "stroke_count": 8,
+    "rank": 121,
+    "hsk": 1,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "明"
+    ],
+    "ru": "значение (англ.): bright, light, brilliant; clear",
+    "translation_ru": "значение (англ.): bright, light, brilliant; clear"
+  },
+  {
+    "hanzi": "三",
+    "pinyin": "sān",
+    "definition_en": "three",
+    "stroke_count": 3,
+    "rank": 125,
+    "hsk": 1,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "三"
+    ],
+    "ru": "значение (англ.): three",
+    "translation_ru": "значение (англ.): three"
+  },
+  {
+    "hanzi": "关",
+    "pinyin": "guān",
+    "definition_en": "frontier pass; close; relation",
+    "stroke_count": 6,
+    "rank": 127,
+    "hsk": 1,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "关"
+    ],
+    "ru": "значение (англ.): frontier pass; close; relation",
+    "translation_ru": "значение (англ.): frontier pass; close; relation"
+  },
+  {
+    "hanzi": "点",
+    "pinyin": "diǎn",
+    "definition_en": "dot, speck, spot; point, degree",
+    "stroke_count": 9,
+    "rank": 128,
+    "hsk": 1,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "点"
+    ],
+    "ru": "значение (англ.): dot, speck, spot; point, degree",
+    "translation_ru": "значение (англ.): dot, speck, spot; point, degree"
+  },
+  {
+    "hanzi": "高",
+    "pinyin": "gāo",
+    "definition_en": "high, tall; lofty, elevated",
+    "stroke_count": 10,
+    "rank": 134,
+    "hsk": 1,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "高"
+    ],
+    "ru": "значение (англ.): high, tall; lofty, elevated",
+    "translation_ru": "значение (англ.): high, tall; lofty, elevated"
+  },
+  {
+    "hanzi": "很",
+    "pinyin": "hěn",
+    "definition_en": "very, quite, much",
+    "stroke_count": 9,
+    "rank": 138,
+    "hsk": 1,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "很"
+    ],
+    "ru": "значение (англ.): very, quite, much",
+    "translation_ru": "значение (англ.): very, quite, much"
+  },
+  {
+    "hanzi": "见",
+    "pinyin": "jiàn",
+    "definition_en": "see, observe, behold; perceive",
+    "stroke_count": 4,
+    "rank": 153,
+    "hsk": 1,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "见"
+    ],
+    "ru": "значение (англ.): see, observe, behold; perceive",
+    "translation_ru": "значение (англ.): see, observe, behold; perceive"
+  },
+  {
+    "hanzi": "什",
+    "pinyin": "shén",
+    "definition_en": "file of ten soldiers; mixed, miscellaneous",
+    "stroke_count": 4,
+    "rank": 156,
+    "hsk": 1,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "什"
+    ],
+    "ru": "значение (англ.): file of ten soldiers; mixed, miscellaneous",
+    "translation_ru": "значение (англ.): file of ten soldiers; mixed, miscellaneous"
+  },
+  {
+    "hanzi": "二",
+    "pinyin": "èr",
+    "definition_en": "two; twice",
+    "stroke_count": 2,
+    "rank": 157,
+    "hsk": 1,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "二"
+    ],
+    "ru": "значение (англ.): two; twice",
+    "translation_ru": "значение (англ.): two; twice"
+  },
+  {
+    "hanzi": "果",
+    "pinyin": "guǒ",
+    "definition_en": "fruit; result",
+    "stroke_count": 8,
+    "rank": 165,
+    "hsk": 1,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "果"
+    ],
+    "ru": "значение (англ.): fruit; result",
+    "translation_ru": "значение (англ.): fruit; result"
+  },
+  {
+    "hanzi": "西",
+    "pinyin": "xī",
+    "definition_en": "west(ern); westward, occident",
+    "stroke_count": 6,
+    "rank": 167,
+    "hsk": 1,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "西"
+    ],
+    "ru": "значение (англ.): west(ern); westward, occident",
+    "translation_ru": "значение (англ.): west(ern); westward, occident"
+  },
+  {
+    "hanzi": "月",
+    "pinyin": "yuè",
+    "definition_en": "moon; month; KangXi radical 74",
+    "stroke_count": 4,
+    "rank": 169,
+    "hsk": 1,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "月"
+    ],
+    "ru": "значение (англ.): moon; month; KangXi radical 74",
+    "translation_ru": "значение (англ.): moon; month; KangXi radical 74"
+  },
+  {
+    "hanzi": "话",
+    "pinyin": "huà",
+    "definition_en": "speech, talk, language; dialect",
+    "stroke_count": 8,
+    "rank": 170,
+    "hsk": 1,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "话"
+    ],
+    "ru": "значение (англ.): speech, talk, language; dialect",
+    "translation_ru": "значение (англ.): speech, talk, language; dialect"
+  },
+  {
+    "hanzi": "回",
+    "pinyin": "huí",
+    "definition_en": "return, turn around; a time",
+    "stroke_count": 6,
+    "rank": 172,
+    "hsk": 1,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "回"
+    ],
+    "ru": "значение (англ.): return, turn around; a time",
+    "translation_ru": "значение (англ.): return, turn around; a time"
+  },
+  {
+    "hanzi": "老",
+    "pinyin": "lǎo",
+    "definition_en": "old, aged; experienced",
+    "stroke_count": 6,
+    "rank": 179,
+    "hsk": 1,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "老"
+    ],
+    "ru": "значение (англ.): old, aged; experienced",
+    "translation_ru": "значение (англ.): old, aged; experienced"
+  },
+  {
+    "hanzi": "先",
+    "pinyin": "xiān",
+    "definition_en": "first, former, previous",
+    "stroke_count": 6,
+    "rank": 188,
+    "hsk": 1,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "先"
+    ],
+    "ru": "значение (англ.): first, former, previous",
+    "translation_ru": "значение (англ.): first, former, previous"
+  },
+  {
+    "hanzi": "儿",
+    "pinyin": "ér",
+    "definition_en": "son, child; KangXi radical 10",
+    "stroke_count": 2,
+    "rank": 192,
+    "hsk": 1,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "儿"
+    ],
+    "ru": "значение (англ.): son, child; KangXi radical 10",
+    "translation_ru": "значение (англ.): son, child; KangXi radical 10"
+  },
+  {
+    "hanzi": "东",
+    "pinyin": "dōng",
+    "definition_en": "east, eastern, eastward",
+    "stroke_count": 5,
+    "rank": 194,
+    "hsk": 1,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "东"
+    ],
+    "ru": "значение (англ.): east, eastern, eastward",
+    "translation_ru": "значение (англ.): east, eastern, eastward"
+  },
+  {
+    "hanzi": "水",
+    "pinyin": "shuǐ",
+    "definition_en": "water, liquid, lotion, juice",
+    "stroke_count": 4,
+    "rank": 202,
+    "hsk": 1,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "水"
+    ],
+    "ru": "значение (англ.): water, liquid, lotion, juice",
+    "translation_ru": "значение (англ.): water, liquid, lotion, juice"
+  },
+  {
+    "hanzi": "名",
+    "pinyin": "míng",
+    "definition_en": "name, rank, title, position",
+    "stroke_count": 6,
+    "rank": 203,
+    "hsk": 1,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "名"
+    ],
+    "ru": "значение (англ.): name, rank, title, position",
+    "translation_ru": "значение (англ.): name, rank, title, position"
+  },
+  {
+    "hanzi": "几",
+    "pinyin": "jǐ",
+    "definition_en": "small table",
+    "stroke_count": 2,
+    "rank": 211,
+    "hsk": 1,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "几"
+    ],
+    "ru": "значение (англ.): small table",
+    "translation_ru": "значение (англ.): small table"
+  },
+  {
+    "hanzi": "认",
+    "pinyin": "rèn",
+    "definition_en": "recognize, know, understand",
+    "stroke_count": 4,
+    "rank": 213,
+    "hsk": 1,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "认"
+    ],
+    "ru": "значение (англ.): recognize, know, understand",
+    "translation_ru": "значение (англ.): recognize, know, understand"
+  },
+  {
+    "hanzi": "系",
+    "pinyin": "xì",
+    "definition_en": "system; line, link, connection",
+    "stroke_count": 7,
+    "rank": 216,
+    "hsk": 1,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "系"
+    ],
+    "ru": "значение (англ.): system; line, link, connection",
+    "translation_ru": "значение (англ.): system; line, link, connection"
+  },
+  {
+    "hanzi": "气",
+    "pinyin": "qì",
+    "definition_en": "steam, vapor; KangXi radical 84",
+    "stroke_count": 4,
+    "rank": 217,
+    "hsk": 1,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "气"
+    ],
+    "ru": "значение (англ.): steam, vapor; KangXi radical 84",
+    "translation_ru": "значение (англ.): steam, vapor; KangXi radical 84"
+  },
+  {
+    "hanzi": "打",
+    "pinyin": "dǎ",
+    "definition_en": "strike, hit, beat; fight; attack",
+    "stroke_count": 5,
+    "rank": 223,
+    "hsk": 1,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "打"
+    ],
+    "ru": "значение (англ.): strike, hit, beat; fight; attack",
+    "translation_ru": "значение (англ.): strike, hit, beat; fight; attack"
+  },
+  {
+    "hanzi": "女",
+    "pinyin": "nǚ",
+    "definition_en": "woman, girl; feminine; rad. 38",
+    "stroke_count": 3,
+    "rank": 224,
+    "hsk": 1,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "女"
+    ],
+    "ru": "значение (англ.): woman, girl; feminine; rad. 38",
+    "translation_ru": "значение (англ.): woman, girl; feminine; rad. 38"
+  },
+  {
+    "hanzi": "四",
+    "pinyin": "sì",
+    "definition_en": "four",
+    "stroke_count": 5,
+    "rank": 226,
+    "hsk": 1,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "四"
+    ],
+    "ru": "значение (англ.): four",
+    "translation_ru": "значение (англ.): four"
+  },
+  {
+    "hanzi": "电",
+    "pinyin": "diàn",
+    "definition_en": "electricity; electric; lightning",
+    "stroke_count": 5,
+    "rank": 230,
+    "hsk": 1,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "电"
+    ],
+    "ru": "значение (англ.): electricity; electric; lightning",
+    "translation_ru": "значение (англ.): electricity; electric; lightning"
+  },
+  {
+    "hanzi": "少",
+    "pinyin": "shǎo",
+    "definition_en": "few, less, inadequate",
+    "stroke_count": 4,
+    "rank": 233,
+    "hsk": 1,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "少"
+    ],
+    "ru": "значение (англ.): few, less, inadequate",
+    "translation_ru": "значение (англ.): few, less, inadequate"
+  },
+  {
+    "hanzi": "太",
+    "pinyin": "tài",
+    "definition_en": "very, too, much; big; extreme",
+    "stroke_count": 4,
+    "rank": 240,
+    "hsk": 1,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "太"
+    ],
+    "ru": "значение (англ.): very, too, much; big; extreme",
+    "translation_ru": "значение (англ.): very, too, much; big; extreme"
+  },
+  {
+    "hanzi": "再",
+    "pinyin": "zài",
+    "definition_en": "again, twice, re-",
+    "stroke_count": 6,
+    "rank": 242,
+    "hsk": 1,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "再"
+    ],
+    "ru": "значение (англ.): again, twice, re-",
+    "translation_ru": "значение (англ.): again, twice, re-"
+  },
+  {
+    "hanzi": "做",
+    "pinyin": "zuò",
+    "definition_en": "work, make; act",
+    "stroke_count": 11,
+    "rank": 246,
+    "hsk": 1,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "做"
+    ],
+    "ru": "значение (англ.): work, make; act",
+    "translation_ru": "значение (англ.): work, make; act"
+  },
+  {
+    "hanzi": "期",
+    "pinyin": "qī",
+    "definition_en": "period of time; date; time limit",
+    "stroke_count": 12,
+    "rank": 253,
+    "hsk": 1,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "期"
+    ],
+    "ru": "значение (англ.): period of time; date; time limit",
+    "translation_ru": "значение (англ.): period of time; date; time limit"
+  },
+  {
+    "hanzi": "五",
+    "pinyin": "wǔ",
+    "definition_en": "five; surname",
+    "stroke_count": 4,
+    "rank": 279,
+    "hsk": 1,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "五"
+    ],
+    "ru": "значение (англ.): five; surname",
+    "translation_ru": "значение (англ.): five; surname"
+  },
+  {
+    "hanzi": "书",
+    "pinyin": "shū",
+    "definition_en": "book, letter, document; writings",
+    "stroke_count": 4,
+    "rank": 282,
+    "hsk": 1,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "书"
+    ],
+    "ru": "значение (англ.): book, letter, document; writings",
+    "translation_ru": "значение (англ.): book, letter, document; writings"
+  },
+  {
+    "hanzi": "听",
+    "pinyin": "tīng",
+    "definition_en": "hear; understand; obey, comply",
+    "stroke_count": 7,
+    "rank": 285,
+    "hsk": 1,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "听"
+    ],
+    "ru": "значение (англ.): hear; understand; obey, comply",
+    "translation_ru": "значение (англ.): hear; understand; obey, comply"
+  },
+  {
+    "hanzi": "住",
+    "pinyin": "zhù",
+    "definition_en": "reside, live at, dwell, lodge; stop",
+    "stroke_count": 7,
+    "rank": 309,
+    "hsk": 1,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "住"
+    ],
+    "ru": "значение (англ.): reside, live at, dwell, lodge; stop",
+    "translation_ru": "значение (англ.): reside, live at, dwell, lodge; stop"
+  },
+  {
+    "hanzi": "北",
+    "pinyin": "běi",
+    "definition_en": "north; northern; northward",
+    "stroke_count": 5,
+    "rank": 315,
+    "hsk": 1,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "北"
+    ],
+    "ru": "значение (англ.): north; northern; northward",
+    "translation_ru": "значение (англ.): north; northern; northward"
+  },
+  {
+    "hanzi": "觉",
+    "pinyin": "jué",
+    "definition_en": "to wake up from sleep; conscious",
+    "stroke_count": 9,
+    "rank": 327,
+    "hsk": 1,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "觉"
+    ],
+    "ru": "значение (англ.): to wake up from sleep; conscious",
+    "translation_ru": "значение (англ.): to wake up from sleep; conscious"
+  },
+  {
+    "hanzi": "师",
+    "pinyin": "shī",
+    "definition_en": "teacher, master, specialist",
+    "stroke_count": 6,
+    "rank": 333,
+    "hsk": 1,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "师"
+    ],
+    "ru": "значение (англ.): teacher, master, specialist",
+    "translation_ru": "значение (англ.): teacher, master, specialist"
+  },
+  {
+    "hanzi": "今",
+    "pinyin": "jīn",
+    "definition_en": "now, today, modern era",
+    "stroke_count": 4,
+    "rank": 336,
+    "hsk": 1,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "今"
+    ],
+    "ru": "значение (англ.): now, today, modern era",
+    "translation_ru": "значение (англ.): now, today, modern era"
+  },
+  {
+    "hanzi": "院",
+    "pinyin": "yuàn",
+    "definition_en": "courtyard, yard, court; school",
+    "stroke_count": 9,
+    "rank": 338,
+    "hsk": 1,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "院"
+    ],
+    "ru": "значение (англ.): courtyard, yard, court; school",
+    "translation_ru": "значение (англ.): courtyard, yard, court; school"
+  },
+  {
+    "hanzi": "识",
+    "pinyin": "shí",
+    "definition_en": "recognize, understand, know",
+    "stroke_count": 7,
+    "rank": 340,
+    "hsk": 1,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "识"
+    ],
+    "ru": "значение (англ.): recognize, understand, know",
+    "translation_ru": "значение (англ.): recognize, understand, know"
+  },
+  {
+    "hanzi": "候",
+    "pinyin": "hòu",
+    "definition_en": "wait; expect; visit; greet",
+    "stroke_count": 10,
+    "rank": 341,
+    "hsk": 1,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "候"
+    ],
+    "ru": "значение (англ.): wait; expect; visit; greet",
+    "translation_ru": "значение (англ.): wait; expect; visit; greet"
+  },
+  {
+    "hanzi": "飞",
+    "pinyin": "fēi",
+    "definition_en": "fly; go quickly; dart; high",
+    "stroke_count": 3,
+    "rank": 347,
+    "hsk": 1,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "飞"
+    ],
+    "ru": "значение (англ.): fly; go quickly; dart; high",
+    "translation_ru": "значение (англ.): fly; go quickly; dart; high"
+  },
+  {
+    "hanzi": "车",
+    "pinyin": "chē",
+    "definition_en": "cart, vehicle; carry in cart",
+    "stroke_count": 4,
+    "rank": 361,
+    "hsk": 1,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "车"
+    ],
+    "ru": "значение (англ.): cart, vehicle; carry in cart",
+    "translation_ru": "значение (англ.): cart, vehicle; carry in cart"
+  },
+  {
+    "hanzi": "服",
+    "pinyin": "fú",
+    "definition_en": "clothes; wear, dress",
+    "stroke_count": 8,
+    "rank": 365,
+    "hsk": 1,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "服"
+    ],
+    "ru": "значение (англ.): clothes; wear, dress",
+    "translation_ru": "значение (англ.): clothes; wear, dress"
+  },
+  {
+    "hanzi": "怎",
+    "pinyin": "zěn",
+    "definition_en": "what? why? how?",
+    "stroke_count": 9,
+    "rank": 382,
+    "hsk": 1,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "怎"
+    ],
+    "ru": "значение (англ.): what? why? how?",
+    "translation_ru": "значение (англ.): what? why? how?"
+  },
+  {
+    "hanzi": "呢",
+    "pinyin": "ne",
+    "definition_en": "interrogative or emphatic final; (Cant.) this",
+    "stroke_count": 8,
+    "rank": 383,
+    "hsk": 1,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "呢"
+    ],
+    "ru": "значение (англ.): interrogative or emphatic final; (Cant.) this",
+    "translation_ru": "значение (англ.): interrogative or emphatic final; (Cant.) this"
+  },
+  {
+    "hanzi": "叫",
+    "pinyin": "jiào",
+    "definition_en": "cry, shout; hail, greet, call",
+    "stroke_count": 5,
+    "rank": 387,
+    "hsk": 1,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "叫"
+    ],
+    "ru": "значение (англ.): cry, shout; hail, greet, call",
+    "translation_ru": "значение (англ.): cry, shout; hail, greet, call"
+  },
+  {
+    "hanzi": "影",
+    "pinyin": "yǐng",
+    "definition_en": "shadow; image, reflection; photograph",
+    "stroke_count": 15,
+    "rank": 390,
+    "hsk": 1,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "影"
+    ],
+    "ru": "значение (англ.): shadow; image, reflection; photograph",
+    "translation_ru": "значение (англ.): shadow; image, reflection; photograph"
+  },
+  {
+    "hanzi": "字",
+    "pinyin": "zì",
+    "definition_en": "letter, character, word",
+    "stroke_count": 6,
+    "rank": 393,
+    "hsk": 1,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "字"
+    ],
+    "ru": "значение (англ.): letter, character, word",
+    "translation_ru": "значение (англ.): letter, character, word"
+  },
+  {
+    "hanzi": "爱",
+    "pinyin": "ài",
+    "definition_en": "love, be fond of, like",
+    "stroke_count": 10,
+    "rank": 394,
+    "hsk": 1,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "爱"
+    ],
+    "ru": "значение (англ.): love, be fond of, like",
+    "translation_ru": "значение (англ.): love, be fond of, like"
+  },
+  {
+    "hanzi": "商",
+    "pinyin": "shāng",
+    "definition_en": "commerce, business, trade",
+    "stroke_count": 11,
+    "rank": 402,
+    "hsk": 1,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "商"
+    ],
+    "ru": "значение (англ.): commerce, business, trade",
+    "translation_ru": "значение (англ.): commerce, business, trade"
+  },
+  {
+    "hanzi": "请",
+    "pinyin": "qǐng",
+    "definition_en": "ask, request; invite; please",
+    "stroke_count": 10,
+    "rank": 421,
+    "hsk": 1,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "请"
+    ],
+    "ru": "значение (англ.): ask, request; invite; please",
+    "translation_ru": "значение (англ.): ask, request; invite; please"
+  },
+  {
+    "hanzi": "视",
+    "pinyin": "shì",
+    "definition_en": "look at, inspect, observe, see",
+    "stroke_count": 8,
+    "rank": 438,
+    "hsk": 1,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "视"
+    ],
+    "ru": "значение (англ.): look at, inspect, observe, see",
+    "translation_ru": "значение (англ.): look at, inspect, observe, see"
+  },
+  {
+    "hanzi": "九",
+    "pinyin": "jiǔ",
+    "definition_en": "nine",
+    "stroke_count": 2,
+    "rank": 445,
+    "hsk": 1,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "九"
+    ],
+    "ru": "значение (англ.): nine",
+    "translation_ru": "значение (англ.): nine"
+  },
+  {
+    "hanzi": "写",
+    "pinyin": "xiě",
+    "definition_en": "write; draw, sketch; compose",
+    "stroke_count": 5,
+    "rank": 448,
+    "hsk": 1,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "写"
+    ],
+    "ru": "значение (англ.): write; draw, sketch; compose",
+    "translation_ru": "значение (англ.): write; draw, sketch; compose"
+  },
+  {
+    "hanzi": "八",
+    "pinyin": "bā",
+    "definition_en": "eight; all around, all sides",
+    "stroke_count": 2,
+    "rank": 451,
+    "hsk": 1,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "八"
+    ],
+    "ru": "значение (англ.): eight; all around, all sides",
+    "translation_ru": "значение (англ.): eight; all around, all sides"
+  },
+  {
+    "hanzi": "吗",
+    "pinyin": "ma",
+    "definition_en": "final interrogative particle",
+    "stroke_count": 6,
+    "rank": 453,
+    "hsk": 1,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "吗"
+    ],
+    "ru": "значение (англ.): final interrogative particle",
+    "translation_ru": "значение (англ.): final interrogative particle"
+  },
+  {
+    "hanzi": "吃",
+    "pinyin": "chī",
+    "definition_en": "eat; drink; suffer, endure, bear",
+    "stroke_count": 6,
+    "rank": 475,
+    "hsk": 1,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "吃"
+    ],
+    "ru": "значение (англ.): eat; drink; suffer, endure, bear",
+    "translation_ru": "значение (англ.): eat; drink; suffer, endure, bear"
+  },
+  {
+    "hanzi": "六",
+    "pinyin": "liù",
+    "definition_en": "number six",
+    "stroke_count": 4,
+    "rank": 478,
+    "hsk": 1,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "六"
+    ],
+    "ru": "значение (англ.): number six",
+    "translation_ru": "значение (англ.): number six"
+  },
+  {
+    "hanzi": "医",
+    "pinyin": "yī",
+    "definition_en": "cure, heal; doctor, medical",
+    "stroke_count": 7,
+    "rank": 482,
+    "hsk": 1,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "医"
+    ],
+    "ru": "значение (англ.): cure, heal; doctor, medical",
+    "translation_ru": "значение (англ.): cure, heal; doctor, medical"
+  },
+  {
+    "hanzi": "号",
+    "pinyin": "hào",
+    "definition_en": "mark, sign; symbol; number",
+    "stroke_count": 5,
+    "rank": 487,
+    "hsk": 1,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "号"
+    ],
+    "ru": "значение (англ.): mark, sign; symbol; number",
+    "translation_ru": "значение (англ.): mark, sign; symbol; number"
+  },
+  {
+    "hanzi": "语",
+    "pinyin": "yǔ",
+    "definition_en": "language, words; saying, expression",
+    "stroke_count": 9,
+    "rank": 493,
+    "hsk": 1,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "语"
+    ],
+    "ru": "значение (англ.): language, words; saying, expression",
+    "translation_ru": "значение (англ.): language, words; saying, expression"
+  },
+  {
+    "hanzi": "七",
+    "pinyin": "qī",
+    "definition_en": "seven",
+    "stroke_count": 2,
+    "rank": 530,
+    "hsk": 1,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "七"
+    ],
+    "ru": "значение (англ.): seven",
+    "translation_ru": "значение (англ.): seven"
+  },
+  {
+    "hanzi": "兴",
+    "pinyin": "xìng",
+    "definition_en": "thrive, prosper, flourish",
+    "stroke_count": 6,
+    "rank": 531,
+    "hsk": 1,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "兴"
+    ],
+    "ru": "значение (англ.): thrive, prosper, flourish",
+    "translation_ru": "значение (англ.): thrive, prosper, flourish"
+  },
+  {
+    "hanzi": "星",
+    "pinyin": "xīng",
+    "definition_en": "a star, planet; any point of light",
+    "stroke_count": 9,
+    "rank": 537,
+    "hsk": 1,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "星"
+    ],
+    "ru": "значение (англ.): a star, planet; any point of light",
+    "translation_ru": "значение (англ.): a star, planet; any point of light"
+  },
+  {
+    "hanzi": "京",
+    "pinyin": "jīng",
+    "definition_en": "capital city",
+    "stroke_count": 8,
+    "rank": 566,
+    "hsk": 1,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "京"
+    ],
+    "ru": "значение (англ.): capital city",
+    "translation_ru": "значение (англ.): capital city"
+  },
+  {
+    "hanzi": "米",
+    "pinyin": "mǐ",
+    "definition_en": "hulled or husked uncooked rice",
+    "stroke_count": 6,
+    "rank": 575,
+    "hsk": 1,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "米"
+    ],
+    "ru": "значение (англ.): hulled or husked uncooked rice",
+    "translation_ru": "значение (англ.): hulled or husked uncooked rice"
+  },
+  {
+    "hanzi": "客",
+    "pinyin": "kè",
+    "definition_en": "guest, traveller; customer",
+    "stroke_count": 9,
+    "rank": 583,
+    "hsk": 1,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "客"
+    ],
+    "ru": "значение (англ.): guest, traveller; customer",
+    "translation_ru": "значение (англ.): guest, traveller; customer"
+  },
+  {
+    "hanzi": "友",
+    "pinyin": "yǒu",
+    "definition_en": "friend, companion; fraternity",
+    "stroke_count": 4,
+    "rank": 594,
+    "hsk": 1,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "友"
+    ],
+    "ru": "значение (англ.): friend, companion; fraternity",
+    "translation_ru": "значение (англ.): friend, companion; fraternity"
+  },
+  {
+    "hanzi": "钱",
+    "pinyin": "qián",
+    "definition_en": "money, currency, coins",
+    "stroke_count": 10,
+    "rank": 603,
+    "hsk": 1,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "钱"
+    ],
+    "ru": "значение (англ.): money, currency, coins",
+    "translation_ru": "значение (англ.): money, currency, coins"
+  },
+  {
+    "hanzi": "热",
+    "pinyin": "rè",
+    "definition_en": "hot; heat; fever; restless; zeal",
+    "stroke_count": 10,
+    "rank": 606,
+    "hsk": 1,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "热"
+    ],
+    "ru": "значение (англ.): hot; heat; fever; restless; zeal",
+    "translation_ru": "значение (англ.): hot; heat; fever; restless; zeal"
+  },
+  {
+    "hanzi": "坐",
+    "pinyin": "zuò",
+    "definition_en": "sit; seat; ride, travel by",
+    "stroke_count": 7,
+    "rank": 611,
+    "hsk": 1,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "坐"
+    ],
+    "ru": "значение (англ.): sit; seat; ride, travel by",
+    "translation_ru": "значение (англ.): sit; seat; ride, travel by"
+  },
+  {
+    "hanzi": "校",
+    "pinyin": "xiào",
+    "definition_en": "school; military field officer",
+    "stroke_count": 10,
+    "rank": 633,
+    "hsk": 1,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "校"
+    ],
+    "ru": "значение (англ.): school; military field officer",
+    "translation_ru": "значение (англ.): school; military field officer"
+  },
+  {
+    "hanzi": "脑",
+    "pinyin": "nǎo",
+    "definition_en": "brain",
+    "stroke_count": 10,
+    "rank": 646,
+    "hsk": 1,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "脑"
+    ],
+    "ru": "значение (англ.): brain",
+    "translation_ru": "значение (англ.): brain"
+  },
+  {
+    "hanzi": "谁",
+    "pinyin": "shuí",
+    "definition_en": "who? whom? whose? anyone?",
+    "stroke_count": 10,
+    "rank": 648,
+    "hsk": 1,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "谁"
+    ],
+    "ru": "значение (англ.): who? whom? whose? anyone?",
+    "translation_ru": "значение (англ.): who? whom? whose? anyone?"
+  },
+  {
+    "hanzi": "哪",
+    "pinyin": "nǎ",
+    "definition_en": "which? where? how?",
+    "stroke_count": 9,
+    "rank": 652,
+    "hsk": 1,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "哪"
+    ],
+    "ru": "значение (англ.): which? where? how?",
+    "translation_ru": "значение (англ.): which? where? how?"
+  },
+  {
+    "hanzi": "喜",
+    "pinyin": "xǐ",
+    "definition_en": "like, love, enjoy; joyful thing",
+    "stroke_count": 12,
+    "rank": 668,
+    "hsk": 1,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "喜"
+    ],
+    "ru": "значение (англ.): like, love, enjoy; joyful thing",
+    "translation_ru": "значение (англ.): like, love, enjoy; joyful thing"
+  },
+  {
+    "hanzi": "习",
+    "pinyin": "xí",
+    "definition_en": "practice; flapping wings",
+    "stroke_count": 3,
+    "rank": 676,
+    "hsk": 1,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "习"
+    ],
+    "ru": "значение (англ.): practice; flapping wings",
+    "translation_ru": "значение (англ.): practice; flapping wings"
+  },
+  {
+    "hanzi": "欢",
+    "pinyin": "huān",
+    "definition_en": "happy, pleased, glad; joy; enjoy",
+    "stroke_count": 6,
+    "rank": 685,
+    "hsk": 1,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "欢"
+    ],
+    "ru": "значение (англ.): happy, pleased, glad; joy; enjoy",
+    "translation_ru": "значение (англ.): happy, pleased, glad; joy; enjoy"
+  },
+  {
+    "hanzi": "冷",
+    "pinyin": "lěng",
+    "definition_en": "cold, cool; lonely",
+    "stroke_count": 7,
+    "rank": 700,
+    "hsk": 1,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "冷"
+    ],
+    "ru": "значение (англ.): cold, cool; lonely",
+    "translation_ru": "значение (англ.): cold, cool; lonely"
+  },
+  {
+    "hanzi": "汉",
+    "pinyin": "hàn",
+    "definition_en": "Chinese people; Chinese language",
+    "stroke_count": 5,
+    "rank": 711,
+    "hsk": 1,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "汉"
+    ],
+    "ru": "значение (англ.): Chinese people; Chinese language",
+    "translation_ru": "значение (англ.): Chinese people; Chinese language"
+  },
+  {
+    "hanzi": "衣",
+    "pinyin": "yī",
+    "definition_en": "clothes, clothing; cover, skin",
+    "stroke_count": 6,
+    "rank": 725,
+    "hsk": 1,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "衣"
+    ],
+    "ru": "значение (англ.): clothes, clothing; cover, skin",
+    "translation_ru": "значение (англ.): clothes, clothing; cover, skin"
+  },
+  {
+    "hanzi": "妈",
+    "pinyin": "mā",
+    "definition_en": "mother, mama",
+    "stroke_count": 6,
+    "rank": 750,
+    "hsk": 1,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "妈"
+    ],
+    "ru": "значение (англ.): mother, mama",
+    "translation_ru": "значение (англ.): mother, mama"
+  },
+  {
+    "hanzi": "读",
+    "pinyin": "dú",
+    "definition_en": "read, study; pronounce",
+    "stroke_count": 10,
+    "rank": 752,
+    "hsk": 1,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "读"
+    ],
+    "ru": "значение (англ.): read, study; pronounce",
+    "translation_ru": "значение (англ.): read, study; pronounce"
+  },
+  {
+    "hanzi": "买",
+    "pinyin": "mǎi",
+    "definition_en": "buy, purchase; bribe, persuade",
+    "stroke_count": 6,
+    "rank": 758,
+    "hsk": 1,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "买"
+    ],
+    "ru": "значение (англ.): buy, purchase; bribe, persuade",
+    "translation_ru": "значение (англ.): buy, purchase; bribe, persuade"
+  },
+  {
+    "hanzi": "岁",
+    "pinyin": "suì",
+    "definition_en": "year; age; harvest",
+    "stroke_count": 6,
+    "rank": 772,
+    "hsk": 1,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "岁"
+    ],
+    "ru": "значение (англ.): year; age; harvest",
+    "translation_ru": "значение (англ.): year; age; harvest"
+  },
+  {
+    "hanzi": "块",
+    "pinyin": "kuài",
+    "definition_en": "piece, lump; dollar",
+    "stroke_count": 7,
+    "rank": 793,
+    "hsk": 1,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "块"
+    ],
+    "ru": "значение (англ.): piece, lump; dollar",
+    "translation_ru": "значение (англ.): piece, lump; dollar"
+  },
+  {
+    "hanzi": "姐",
+    "pinyin": "jiě",
+    "definition_en": "elder sister, young lady",
+    "stroke_count": 8,
+    "rank": 830,
+    "hsk": 1,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "姐"
+    ],
+    "ru": "значение (англ.): elder sister, young lady",
+    "translation_ru": "значение (англ.): elder sister, young lady"
+  },
+  {
+    "hanzi": "亮",
+    "pinyin": "liàng",
+    "definition_en": "bright, brilliant, radiant, light",
+    "stroke_count": 9,
+    "rank": 840,
+    "hsk": 1,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "亮"
+    ],
+    "ru": "значение (англ.): bright, brilliant, radiant, light",
+    "translation_ru": "значение (англ.): bright, brilliant, radiant, light"
+  },
+  {
+    "hanzi": "朋",
+    "pinyin": "péng",
+    "definition_en": "friend, pal, acquaintance",
+    "stroke_count": 8,
+    "rank": 882,
+    "hsk": 1,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "朋"
+    ],
+    "ru": "значение (англ.): friend, pal, acquaintance",
+    "translation_ru": "значение (англ.): friend, pal, acquaintance"
+  },
+  {
+    "hanzi": "谢",
+    "pinyin": "xiè",
+    "definition_en": "thank; decline",
+    "stroke_count": 12,
+    "rank": 897,
+    "hsk": 1,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "谢"
+    ],
+    "ru": "значение (англ.): thank; decline",
+    "translation_ru": "значение (англ.): thank; decline"
+  },
+  {
+    "hanzi": "钟",
+    "pinyin": "zhōng",
+    "definition_en": "clock; bell",
+    "stroke_count": 9,
+    "rank": 905,
+    "hsk": 1,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "钟"
+    ],
+    "ru": "значение (англ.): clock; bell",
+    "translation_ru": "значение (англ.): clock; bell"
+  },
+  {
+    "hanzi": "雨",
+    "pinyin": "yǔ",
+    "definition_en": "rain; rainy; KangXi radical 173",
+    "stroke_count": 8,
+    "rank": 928,
+    "hsk": 1,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "雨"
+    ],
+    "ru": "значение (англ.): rain; rainy; KangXi radical 173",
+    "translation_ru": "значение (англ.): rain; rainy; KangXi radical 173"
+  },
+  {
+    "hanzi": "饭",
+    "pinyin": "fàn",
+    "definition_en": "cooked rice; food, meal",
+    "stroke_count": 7,
+    "rank": 935,
+    "hsk": 1,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "饭"
+    ],
+    "ru": "значение (англ.): cooked rice; food, meal",
+    "translation_ru": "значение (англ.): cooked rice; food, meal"
+  },
+  {
+    "hanzi": "睡",
+    "pinyin": "shuì",
+    "definition_en": "sleep, doze",
+    "stroke_count": 13,
+    "rank": 964,
+    "hsk": 1,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "睡"
+    ],
+    "ru": "значение (англ.): sleep, doze",
+    "translation_ru": "значение (англ.): sleep, doze"
+  },
+  {
+    "hanzi": "喝",
+    "pinyin": "hē",
+    "definition_en": "drink; shout, call out",
+    "stroke_count": 12,
+    "rank": 983,
+    "hsk": 1,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "喝"
+    ],
+    "ru": "значение (англ.): drink; shout, call out",
+    "translation_ru": "значение (англ.): drink; shout, call out"
+  },
+  {
+    "hanzi": "午",
+    "pinyin": "wǔ",
+    "definition_en": "noon; 7th terrestrial branch",
+    "stroke_count": 4,
+    "rank": 1004,
+    "hsk": 1,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "午"
+    ],
+    "ru": "значение (англ.): noon; 7th terrestrial branch",
+    "translation_ru": "значение (англ.): noon; 7th terrestrial branch"
+  },
+  {
+    "hanzi": "店",
+    "pinyin": "diàn",
+    "definition_en": "shop, store; inn, hotel",
+    "stroke_count": 8,
+    "rank": 1041,
+    "hsk": 1,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "店"
+    ],
+    "ru": "значение (англ.): shop, store; inn, hotel",
+    "translation_ru": "значение (англ.): shop, store; inn, hotel"
+  },
+  {
+    "hanzi": "爸",
+    "pinyin": "bà",
+    "definition_en": "father, papa",
+    "stroke_count": 8,
+    "rank": 1050,
+    "hsk": 1,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "爸"
+    ],
+    "ru": "значение (англ.): father, papa",
+    "translation_ru": "значение (англ.): father, papa"
+  },
+  {
+    "hanzi": "桌",
+    "pinyin": "zhuō",
+    "definition_en": "table, desk, stand",
+    "stroke_count": 10,
+    "rank": 1193,
+    "hsk": 1,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "桌"
+    ],
+    "ru": "значение (англ.): table, desk, stand",
+    "translation_ru": "значение (англ.): table, desk, stand"
+  },
+  {
+    "hanzi": "菜",
+    "pinyin": "cài",
+    "definition_en": "vegetables; dish, order; food",
+    "stroke_count": 11,
+    "rank": 1266,
+    "hsk": 1,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "菜"
+    ],
+    "ru": "значение (англ.): vegetables; dish, order; food",
+    "translation_ru": "значение (англ.): vegetables; dish, order; food"
+  },
+  {
+    "hanzi": "茶",
+    "pinyin": "chá",
+    "definition_en": "tea",
+    "stroke_count": 9,
+    "rank": 1272,
+    "hsk": 1,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "茶"
+    ],
+    "ru": "значение (англ.): tea",
+    "translation_ru": "значение (англ.): tea"
+  },
+  {
+    "hanzi": "狗",
+    "pinyin": "gǒu",
+    "definition_en": "dog, canis familiaris",
+    "stroke_count": 8,
+    "rank": 1281,
+    "hsk": 1,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "狗"
+    ],
+    "ru": "собака",
+    "translation_ru": "собака"
+  },
+  {
+    "hanzi": "杯",
+    "pinyin": "bēi",
+    "definition_en": "cup, glass",
+    "stroke_count": 8,
+    "rank": 1396,
+    "hsk": 1,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "杯"
+    ],
+    "ru": "значение (англ.): cup, glass",
+    "translation_ru": "значение (англ.): cup, glass"
+  },
+  {
+    "hanzi": "租",
+    "pinyin": "zū",
+    "definition_en": "rent, lease; rental; tax",
+    "stroke_count": 10,
+    "rank": 1397,
+    "hsk": 1,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "租"
+    ],
+    "ru": "значение (англ.): rent, lease; rental; tax",
+    "translation_ru": "значение (англ.): rent, lease; rental; tax"
+  },
+  {
+    "hanzi": "昨",
+    "pinyin": "zuó",
+    "definition_en": "yesterday; in former times, past",
+    "stroke_count": 9,
+    "rank": 1475,
+    "hsk": 1,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "昨"
+    ],
+    "ru": "значение (англ.): yesterday; in former times, past",
+    "translation_ru": "значение (англ.): yesterday; in former times, past"
+  },
+  {
+    "hanzi": "漂",
+    "pinyin": "piào",
+    "definition_en": "float, drift; tossed about",
+    "stroke_count": 14,
+    "rank": 1568,
+    "hsk": 1,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "漂"
+    ],
+    "ru": "значение (англ.): float, drift; tossed about",
+    "translation_ru": "значение (англ.): float, drift; tossed about"
+  },
+  {
+    "hanzi": "椅",
+    "pinyin": "yǐ",
+    "definition_en": "chair, seat",
+    "stroke_count": 12,
+    "rank": 1663,
+    "hsk": 1,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "椅"
+    ],
+    "ru": "значение (англ.): chair, seat",
+    "translation_ru": "значение (англ.): chair, seat"
+  },
+  {
+    "hanzi": "猫",
+    "pinyin": "māo",
+    "definition_en": "cat",
+    "stroke_count": 11,
+    "rank": 1673,
+    "hsk": 1,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "猫"
+    ],
+    "ru": "значение (англ.): cat",
+    "translation_ru": "значение (англ.): cat"
+  },
+  {
+    "hanzi": "喂",
+    "pinyin": "wèi",
+    "definition_en": "interjection to call attention",
+    "stroke_count": 12,
+    "rank": 1988,
+    "hsk": 1,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "喂"
+    ],
+    "ru": "значение (англ.): interjection to call attention",
+    "translation_ru": "значение (англ.): interjection to call attention"
+  },
+  {
+    "hanzi": "苹",
+    "pinyin": "píng",
+    "definition_en": "artemisia; duckweed; apple",
+    "stroke_count": 8,
+    "rank": 2478,
+    "hsk": 1,
+    "kind": "character",
+    "source": "hanziDB.csv (frequency rank, based on Jun Da list)",
+    "tokens": [
+      "苹"
+    ],
+    "ru": "значение (англ.): artemisia; duckweed; apple",
+    "translation_ru": "значение (англ.): artemisia; duckweed; apple"
+  }
+]

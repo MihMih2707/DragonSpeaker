@@ -1,0 +1,48 @@
+{
+  "meta": {
+    "name": "DragonSpeaker Characters DB",
+    "schema": "v1",
+    "updated": "2025-12-19",
+    "fields": [
+      "hanzi",
+      "pinyin",
+      "ru",
+      "hsk",
+      "kind",
+      "tokens"
+    ],
+    "levels": [
+      "hsk1",
+      "hsk2",
+      "hsk3",
+      "hsk4",
+      "hsk5",
+      "hsk6"
+    ]
+  },
+  "counts": {
+    "hsk1": 174,
+    "hsk2": 173,
+    "hsk3": 270,
+    "hsk4": 447,
+    "hsk5": 621,
+    "hsk6": 977,
+    "all": 2662,
+    "hanzi3000": 3000,
+    "all_hanzi": 3000,
+    "hanzi10000": 10000
+  },
+  "files": {
+    "meta": "meta.json",
+    "hsk1": "hsk1.json",
+    "hsk2": "hsk2.json",
+    "hsk3": "hsk3.json",
+    "hsk4": "hsk4.json",
+    "hsk5": "hsk5.json",
+    "hsk6": "hsk6.json",
+    "all": "all.json",
+    "hanzi3000": "hanzi3000.json",
+    "all_hanzi": "all_hanzi.json",
+    "hanzi10000": "hanzi10000.json"
+  }
+}

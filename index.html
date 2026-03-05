@@ -1,0 +1,547 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="paper" data-theme-mode="auto" class="theme-preload">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="DragonSpeaker — веб‑приложение для изучения китайских иероглифов и пиньинь (HSK 1–6 + 10k).">
+    <meta name="theme-color" content="#f6f1e4">
+    <meta name="application-name" content="DragonSpeaker">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <link rel="manifest" href="manifest.webmanifest">
+    <link rel="icon" type="image/png" sizes="32x32" href="assets/icons/favicon-32.png">
+    <link rel="icon" type="image/png" sizes="192x192" href="assets/icons/icon-192.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="assets/icons/apple-touch-icon.png">
+    
+    <title>DragonSpeaker - Изучение китайского языка</title>
+    
+
+    <script>
+    (function() {
+      try {
+        const root = document.documentElement;
+        root.classList.add('theme-preload');
+
+        const KEY = 'dragonspeaker_theme'; // mode: paper | night | auto
+        const saved = localStorage.getItem(KEY);
+        const mode = (saved === 'paper' || saved === 'night' || saved === 'auto') ? saved : 'auto';
+
+        const prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+        const applied = (mode === 'auto') ? (prefersDark ? 'night' : 'paper') : mode;
+
+        root.setAttribute('data-theme-mode', mode);
+        root.setAttribute('data-theme', applied);
+
+        // Sync browser UI color (PWA / mobile address bar) with theme
+        const metaTheme = document.querySelector('meta[name="theme-color"]') || (function() {
+          const m = document.createElement('meta');
+          m.setAttribute('name', 'theme-color');
+          document.head.appendChild(m);
+          return m;
+        })();
+        metaTheme.setAttribute('content', applied === 'night' ? '#05060a' : '#f6f1e4');
+      } catch (e) {}
+    })();
+    </script>
+
+    <link rel="stylesheet" href="css/main.css">
+
+</head>
+<body>
+    
+
+    <div id="loader-overlay" class="loader-overlay" style="display:none" aria-live="polite" aria-busy="true">
+      <div class="loader-card">
+        <div class="loader-spinner" aria-hidden="true"></div>
+        <div class="loader-text" id="loader-text">Загрузка…</div>
+      </div>
+    </div>
+
+    <div id="toast-stack" class="toast-stack" aria-live="polite" aria-atomic="true"></div>
+
+    <!-- Theme backgrounds (cross‑fade Paper‑Ink / Night‑Ink) -->
+    <div class="theme-bg theme-bg--paper" aria-hidden="true"></div>
+    <div class="theme-bg theme-bg--night" aria-hidden="true"></div>
+
+<!-- Детализированные декоративные элементы -->
+    <div class="chinese-border-top"></div>
+    <div class="chinese-border-bottom"></div>
+    
+    <div class="chinese-corner corner-tl"></div>
+    <div class="chinese-corner corner-tr"></div>
+    <div class="chinese-corner corner-bl"></div>
+    <div class="chinese-corner corner-br"></div>
+    
+    <div class="pagoda-decoration pagoda-left"></div>
+    <div class="pagoda-decoration pagoda-right"></div>
+    
+    <div class="chinese-lantern lantern-1"></div>
+    <div class="chinese-lantern lantern-2"></div>
+    
+    <div class="detailed-dragon dragon-top"></div>
+    <div class="detailed-dragon dragon-bottom"></div>
+    
+    <div class="chinese-character-detailed char-detailed-1">龍</div>
+    <div class="chinese-character-detailed char-detailed-2">鳳</div>
+    <div class="chinese-character-detailed char-detailed-3">祥</div>
+    <div class="chinese-character-detailed char-detailed-4">瑞</div>
+    
+    <div class="bamboo-grove bamboo-left"></div>
+    <div class="bamboo-grove bamboo-right"></div>
+    
+    <div class="detailed-fan fan-detailed-left"></div>
+    <div class="detailed-fan fan-detailed-right"></div>
+    
+    <div class="floating-petal petal-1"></div>
+    <div class="floating-petal petal-2"></div>
+    <div class="floating-petal petal-3"></div>
+    <div class="floating-petal petal-4"></div>
+    <div class="floating-petal petal-5"></div>
+    
+    <div class="chinese-lattice"></div>
+    
+    <div class="container">
+        <header>
+            <div class="dragon-decoration dragon-left"></div>
+            <div class="dragon-decoration dragon-right"></div>
+            <h1>DragonSpeaker</h1>
+            <div class="subtitle">Погрузитесь в мир китайского языка с силой дракона</div>
+            <div class="year-badge">2026</div>
+            <!-- Theme switch: Auto / Paper‑Ink / Night‑Ink -->
+            <div class="theme-switch" id="theme-switch" role="group" aria-label="Тема оформления">
+                <button class="theme-switch__btn" type="button" data-mode="auto" aria-pressed="false" title="Auto (как в системе)">
+                    <span class="theme-switch__icon" aria-hidden="true">A</span>
+                    <span class="theme-switch__label">Auto</span>
+                </button>
+                <button class="theme-switch__btn" type="button" data-mode="paper" aria-pressed="false" title="Paper‑Ink">
+                    <span class="theme-switch__icon" aria-hidden="true">☀️</span>
+                    <span class="theme-switch__label">Paper</span>
+                </button>
+                <button class="theme-switch__btn" type="button" data-mode="night" aria-pressed="false" title="Night‑Ink">
+                    <span class="theme-switch__icon" aria-hidden="true">🌙</span>
+                    <span class="theme-switch__label">Night</span>
+                </button>
+            </div>
+
+        </header>
+        
+        <div class="nav-tabs">
+            <div class="tab active" data-tab="hsk1">HSK 1</div>
+            <div class="tab" data-tab="hsk2">HSK 2</div>
+            <div class="tab" data-tab="hsk3">HSK 3</div>
+            <div class="tab" data-tab="hsk4">HSK 4</div>
+            <div class="tab" data-tab="hsk5">HSK 5</div>
+            <div class="tab" data-tab="hsk6">HSK 6</div>
+            <div class="tab" data-tab="hanzi10k">10 000 иероглифов</div>
+            <div class="tab" data-tab="all">Все иероглифы</div>
+            <div class="tab" data-tab="test">Тест: Перевод</div>
+            <div class="tab" data-tab="pinyin-test">Тест: Пиньинь</div>
+            <div class="tab" data-tab="theory">Теория</div>
+            <div class="tab" data-tab="progress">Прогресс</div>
+        </div>
+        
+        <div class="content-section active" id="hsk1">
+            <h2 class="section-title">Иероглифы HSK 1</h2>
+            <input type="text" class="search-box" data-search="hsk1" placeholder="Поиск иероглифов...">
+            <div class="characters-grid" id="hsk1-grid">
+                <!-- Иероглифы HSK1 будут добавлены через JavaScript -->
+            </div>
+        </div>
+        
+        <div class="content-section" id="hsk2">
+            <h2 class="section-title">Иероглифы HSK 2</h2>
+            <input type="text" class="search-box" data-search="hsk2" placeholder="Поиск иероглифов...">
+            <div class="characters-grid" id="hsk2-grid">
+                <!-- Иероглифы HSK2 будут добавлены через JavaScript -->
+            </div>
+        </div>
+        
+        
+        <div class="content-section" id="hsk3">
+            <h2 class="section-title">Иероглифы HSK 3</h2>
+            <input type="text" class="search-box" data-search="hsk3" placeholder="Поиск... (иероглиф / пиньинь / перевод)">
+            <div class="characters-grid" id="hsk3-grid"></div>
+        </div>
+
+        <div class="content-section" id="hsk4">
+            <h2 class="section-title">Иероглифы HSK 4</h2>
+            <input type="text" class="search-box" data-search="hsk4" placeholder="Поиск... (иероглиф / пиньинь / перевод)">
+            <div class="characters-grid" id="hsk4-grid"></div>
+        </div>
+
+        <div class="content-section" id="hsk5">
+            <h2 class="section-title">Иероглифы HSK 5</h2>
+            <input type="text" class="search-box" data-search="hsk5" placeholder="Поиск... (иероглиф / пиньинь / перевод)">
+            <div class="characters-grid" id="hsk5-grid"></div>
+        </div>
+
+        <div class="content-section" id="hsk6">
+            <h2 class="section-title">Иероглифы HSK 6</h2>
+            <input type="text" class="search-box" data-search="hsk6" placeholder="Поиск... (иероглиф / пиньинь / перевод)">
+            <div class="characters-grid" id="hsk6-grid"></div>
+        </div>
+
+        <div class="content-section" id="hanzi10k">
+            <h2 class="section-title">10 000 иероглифов</h2>
+            <input type="text" class="search-box" data-search="hanzi10k" placeholder="Поиск... (иероглиф / пиньинь / значение)">
+            <div style="text-align:center; margin-bottom: 10px; opacity:0.9;">
+                <small>Показ по страницам, чтобы браузер не тормозил.</small>
+            </div>
+            <div class="characters-grid" id="hanzi10k-grid"></div>
+            <div style="display:flex; gap:10px; justify-content:center; margin-top: 15px; flex-wrap: wrap;">
+                <button class="btn" id="hanzi10k-load-more">Загрузить ещё</button>
+                <button class="btn btn-secondary" id="hanzi10k-reset">С начала</button>
+            </div>
+            <div style="text-align:center; margin-top: 10px; opacity:0.9;">
+                <small id="hanzi10k-status"></small>
+            </div>
+        </div>
+
+<div class="content-section" id="all">
+            <h2 class="section-title">Все иероглифы (1000+)</h2>
+            <input type="text" class="search-box" data-search="all" placeholder="Поиск иероглифов...">
+            <div class="characters-grid" id="all-grid">
+                <!-- Все иероглифы будут добавлены через JavaScript -->
+            </div>
+        </div>
+        
+        <div class="content-section" id="test">
+            <h2 class="section-title">Тестирование: Знание переводов</h2>
+            <div style="text-align:center; margin-top:-5px; margin-bottom:15px;">
+                <label style="margin-right:10px; opacity:0.9;">Набор:</label>
+                <select id="test-dataset" class="search-box" style="max-width:420px; margin:0 auto; display:inline-block; border-radius:12px;">
+                    <option value="all">Все (HSK 1–6 словарь)</option>
+                    <option value="hsk1" selected>HSK 1</option>
+                    <option value="hsk2">HSK 2</option>
+                    <option value="hsk3">HSK 3</option>
+                    <option value="hsk4">HSK 4</option>
+                    <option value="hsk5">HSK 5</option>
+                    <option value="hsk6">HSK 6</option>
+                </select>
+            </div>
+            <div class="test-container">
+                <div class="question" id="test-question">?</div>
+                <div class="options" id="test-options">
+                    <!-- Варианты ответов будут добавлены через JavaScript -->
+                </div>
+                <div class="test-controls">
+                    <button class="btn" id="next-question">Следующий вопрос</button>
+                    <button class="btn btn-secondary" id="reset-test">Начать заново</button>
+                </div>
+                <div class="progress-bar">
+                    <div class="progress" id="test-progress"></div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Новая секция для тестирования пиньинь -->
+        <div class="content-section" id="pinyin-test">
+            <h2 class="section-title">Тестирование: Знание пиньинь</h2>
+            <div style="text-align:center; margin-top:-5px; margin-bottom:15px;">
+                <label style="margin-right:10px; opacity:0.9;">Набор:</label>
+                <select id="pinyin-dataset" class="search-box" style="max-width:420px; margin:0 auto; display:inline-block; border-radius:12px;">
+                    <option value="hanzi10000">10 000 иероглифов</option>
+                    <option value="all">Все (HSK 1–6 словарь)</option>
+                    <option value="hsk1" selected>HSK 1</option>
+                    <option value="hsk2">HSK 2</option>
+                    <option value="hsk3">HSK 3</option>
+                    <option value="hsk4">HSK 4</option>
+                    <option value="hsk5">HSK 5</option>
+                    <option value="hsk6">HSK 6</option>
+                </select>
+            </div>
+            <div class="test-container">
+                <div class="question" id="pinyin-question">?</div>
+                <div class="options" id="pinyin-options">
+                    <!-- Варианты ответов будут добавлены через JavaScript -->
+                </div>
+                <div class="test-controls">
+                    <button class="btn" id="next-pinyin-question">Следующий вопрос</button>
+                    <button class="btn btn-secondary" id="reset-pinyin-test">Начать заново</button>
+                </div>
+                <div class="progress-bar">
+                    <div class="progress" id="pinyin-progress"></div>
+                </div>
+                <div style="margin-top: 20px; text-align: center; color: var(--primary-gold);">
+                    <small>Выберите правильный пиньинь для показанного иероглифа</small>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Новая секция для теории -->
+        <div class="content-section" id="theory">
+            <h2 class="section-title">Теория китайского языка</h2>
+            <div style="max-width: 800px; margin: 0 auto;">
+                
+                <h3 style="color: var(--primary-gold); margin-top: 25px; margin-bottom: 15px; border-bottom: 1px solid rgba(255, 215, 0, 0.3); padding-bottom: 8px;">
+                    1. Пиньинь
+                </h3>
+                <p style="line-height: 1.6; margin-bottom: 20px; font-size: 1.1rem;">
+                    Пиньинь — это система фонетической транскрипции или латинская транскрипция китайских иероглифов. 
+                    Она используется для произношения каждого иероглифа. Один иероглиф соответствует одному слогу пиньинь.
+                </p>
+                
+                <div style="background-color: rgba(42, 42, 42, 0.6); border-radius: 10px; padding: 20px; margin-top: 20px; border-left: 4px solid var(--primary-red);">
+                    <h4 style="color: var(--primary-gold); margin-bottom: 15px;">Интересные факты о пиньинь:</h4>
+                    <ul style="list-style-type: none; padding-left: 0;">
+                        <li style="margin-bottom: 10px; padding-left: 20px; position: relative;">
+                            <span style="color: var(--primary-red); position: absolute; left: 0;">•</span>
+                            <strong>Создание:</strong> Пиньинь был разработан в 1950-х годах в КНР под руководством Чжоу Югуана
+                        </li>
+                        <li style="margin-bottom: 10px; padding-left: 20px; position: relative;">
+                            <span style="color: var(--primary-red); position: absolute; left: 0;">•</span>
+                            <strong>Официальный статус:</strong> Принят как официальная система транскрипции в 1958 году
+                        </li>
+                        <li style="margin-bottom: 10px; padding-left: 20px; position: relative;">
+                            <span style="color: var(--primary-red); position: absolute; left: 0;">•</span>
+                            <strong>Международное признание:</strong> ISO принял пиньинь как стандарт в 1982 году
+                        </li>
+                        <li style="margin-bottom: 10px; padding-left: 20px; position: relative;">
+                            <span style="color: var(--primary-red); position: absolute; left: 0;">•</span>
+                            <strong>Обучение:</strong> Дети в Китае сначала учат пиньинь, а потом уже иероглифы
+                        </li>
+                    </ul>
+                </div>
+                
+                <h3 style="color: var(--primary-gold); margin-top: 35px; margin-bottom: 15px; border-bottom: 1px solid rgba(255, 215, 0, 0.3); padding-bottom: 8px;">
+                    2. Тоны
+                </h3>
+                <p style="line-height: 1.6; margin-bottom: 20px; font-size: 1.1rem;">
+                    В китайском языке существует 4 основных тона и нейтральный тон. Тоны изменяют значение слова, даже если произношение звуков одинаковое.
+                </p>
+                
+                <div style="background-color: rgba(42, 42, 42, 0.6); border-radius: 10px; padding: 20px; margin-top: 20px; border-left: 4px solid var(--primary-red);">
+                    <h4 style="color: var(--primary-gold); margin-bottom: 15px;">Основные тоны в китайском языке:</h4>
+                    <ul style="list-style-type: none; padding-left: 0;">
+                        <li style="margin-bottom: 10px; padding-left: 20px; position: relative;">
+                            <span style="color: var(--primary-red); position: absolute; left: 0;">1.</span>
+                            <strong>Первый тон (¯)</strong> — высокий и ровный тон, как будто вы поете ноту
+                        </li>
+                        <li style="margin-bottom: 10px; padding-left: 20px; position: relative;">
+                            <span style="color: var(--primary-red); position: absolute; left: 0;">2.</span>
+                            <strong>Второй тон (´)</strong> — восходящий тон (как вопрос в конце предложения)
+                        </li>
+                        <li style="margin-bottom: 10px; padding-left: 20px; position: relative;">
+                            <span style="color: var(--primary-red); position: absolute; left: 0;">3.</span>
+                            <strong>Третий тон (ˇ)</strong> — низкий нисходяще-восходящий тон, похож на "впадину"
+                        </li>
+                        <li style="margin-bottom: 10px; padding-left: 20px; position: relative;">
+                            <span style="color: var(--primary-red); position: absolute; left: 0;">4.</span>
+                            <strong>Четвертый тон (`)</strong> — резко нисходящий тон, как команда "стой!"
+                        </li>
+                        <li style="margin-bottom: 10px; padding-left: 20px; position: relative;">
+                            <span style="color: var(--primary-red); position: absolute; left: 0;">5.</span>
+                            <strong>Нейтральный тон</strong> — легкий, быстрый тон без обозначения, короче остальных
+                        </li>
+                    </ul>
+                </div>
+                
+                <div style="background-color: rgba(42, 42, 42, 0.6); border-radius: 10px; padding: 20px; margin-top: 20px; border-left: 4px solid var(--primary-gold);">
+                    <h4 style="color: var(--primary-gold); margin-bottom: 15px;">Примеры изменения значения в зависимости от тона:</h4>
+                    <p style="margin-bottom: 10px; font-style: italic;">
+                        Слово "ma" с разными тонами:
+                    </p>
+                    <ul style="list-style-type: none; padding-left: 0;">
+                        <li style="margin-bottom: 8px;">
+                            <span style="color: var(--primary-red); font-weight: bold;">mā</span> (первый тон) — мама
+                        </li>
+                        <li style="margin-bottom: 8px;">
+                            <span style="color: var(--primary-red); font-weight: bold;">má</span> (второй тон) — конопля
+                        </li>
+                        <li style="margin-bottom: 8px;">
+                            <span style="color: var(--primary-red); font-weight: bold;">mǎ</span> (третий тон) — лошадь
+                        </li>
+                        <li style="margin-bottom: 8px;">
+                            <span style="color: var(--primary-red); font-weight: bold;">mà</span> (четвертый тон) — ругать
+                        </li>
+                    </ul>
+                </div>
+                
+                <h3 style="color: var(--primary-gold); margin-top: 35px; margin-bottom: 15px; border-bottom: 1px solid rgba(255, 215, 0, 0.3); padding-bottom: 8px;">
+                    3. Иероглифы: структура и особенности
+                </h3>
+                
+                <div style="background-color: rgba(42, 42, 42, 0.6); border-radius: 10px; padding: 20px; margin-top: 20px; border-left: 4px solid var(--primary-red);">
+                    <h4 style="color: var(--primary-gold); margin-bottom: 15px;">Удивительные факты об иероглифах:</h4>
+                    <ul style="list-style-type: none; padding-left: 0;">
+                        <li style="margin-bottom: 10px; padding-left: 20px; position: relative;">
+                            <span style="color: var(--primary-red); position: absolute; left: 0;">•</span>
+                            <strong>Древность:</strong> Китайская письменность — одна из старейших в мире, ей более 3000 лет
+                        </li>
+                        <li style="margin-bottom: 10px; padding-left: 20px; position: relative;">
+                            <span style="color: var(--primary-red); position: absolute; left: 0;">•</span>
+                            <strong>Количество:</strong> В словаре Канси (1716 г.) содержится 47,035 иероглифов
+                        </li>
+                        <li style="margin-bottom: 10px; padding-left: 20px; position: relative;">
+                            <span style="color: var(--primary-red); position: absolute; left: 0;">•</span>
+                            <strong>Для повседневного общения</strong> достаточно знать 2000-3000 иероглифов
+                        </li>
+                        <li style="margin-bottom: 10px; padding-left: 20px; position: relative;">
+                            <span style="color: var(--primary-red); position: absolute; left: 0;">•</span>
+                            <strong>Самый сложный иероглиф</strong> "biáng" содержит 58 черт и используется только в названии лапши
+                        </li>
+                    </ul>
+                </div>
+                
+                <div style="background-color: rgba(42, 42, 42, 0.6); border-radius: 10px; padding: 20px; margin-top: 20px; border-left: 4px solid var(--primary-gold);">
+                    <h4 style="color: var(--primary-gold); margin-bottom: 15px;">Типы иероглифов:</h4>
+                    <ul style="list-style-type: none; padding-left: 0;">
+                        <li style="margin-bottom: 10px; padding-left: 20px; position: relative;">
+                            <span style="color: var(--primary-red); position: absolute; left: 0;">1.</span>
+                            <strong>Пиктограммы</strong> — стилизованные рисунки (например: 日 - солнце, 山 - гора)
+                        </li>
+                        <li style="margin-bottom: 10px; padding-left: 20px; position: relative;">
+                            <span style="color: var(--primary-red); position: absolute; left: 0;">2.</span>
+                            <strong>Идеограммы</strong> — символы, представляющие идеи (например: 上 - верх, 下 - низ)
+                        </li>
+                        <li style="margin-bottom: 10px; padding-left: 20px; position: relative;">
+                            <span style="color: var(--primary-red); position: absolute; left: 0;">3.</span>
+                            <strong>Сложные идеограммы</strong> — комбинация двух или более символов (например: 明 - свет = 日 + 月)
+                        </li>
+                        <li style="margin-bottom: 10px; padding-left: 20px; position: relative;">
+                            <span style="color: var(--primary-red); position: absolute; left: 0;">4.</span>
+                            <strong>Фоноидеограммы</strong> — содержат ключ (значение) и фонетик (произношение)
+                        </li>
+                    </ul>
+                </div>
+                
+                <h3 style="color: var(--primary-gold); margin-top: 35px; margin-bottom: 15px; border-bottom: 1px solid rgba(255, 215, 0, 0.3); padding-bottom: 8px;">
+                    4. Грамматика китайского языка
+                </h3>
+                
+                <div style="background-color: rgba(42, 42, 42, 0.6); border-radius: 10px; padding: 20px; margin-top: 20px; border-left: 4px solid var(--primary-red);">
+                    <h4 style="color: var(--primary-gold); margin-bottom: 15px;">Особенности китайской грамматики:</h4>
+                    <ul style="list-style-type: none; padding-left: 0;">
+                        <li style="margin-bottom: 10px; padding-left: 20px; position: relative;">
+                            <span style="color: var(--primary-red); position: absolute; left: 0;">✓</span>
+                            <strong>Отсутствие спряжений:</strong> Глаголы не изменяются по лицам, числам и временам
+                        </li>
+                        <li style="margin-bottom: 10px; padding-left: 20px; position: relative;">
+                            <span style="color: var(--primary-red); position: absolute; left: 0;">✓</span>
+                            <strong>Отсутствие родов:</strong> Нет мужского, женского или среднего рода
+                        </li>
+                        <li style="margin-bottom: 10px; padding-left: 20px; position: relative;">
+                            <span style="color: var(--primary-red); position: absolute; left: 0;">✓</span>
+                            <strong>Порядок слов SVO:</strong> Подлежащее-Сказуемое-Дополнение, как в английском
+                        </li>
+                        <li style="margin-bottom: 10px; padding-left: 20px; position: relative;">
+                            <span style="color: var(--primary-red); position: absolute; left: 0;">✓</span>
+                            <strong>Счетные слова:</strong> Обязательны при счете предметов (например: 三本书 - три книги)
+                        </li>
+                        <li style="margin-bottom: 10px; padding-left: 20px; position: relative;">
+                            <span style="color: var(--primary-red); position: absolute; left: 0;">✓</span>
+                            <strong>Мера времени:</strong> Время выражается частицами (了, 过, 着) и контекстом
+                        </li>
+                    </ul>
+                </div>
+                
+                <h3 style="color: var(--primary-gold); margin-top: 35px; margin-bottom: 15px; border-bottom: 1px solid rgba(255, 215, 0, 0.3); padding-bottom: 8px;">
+                    5. Культурные особенности и полезные советы
+                </h3>
+                
+                <div style="background-color: rgba(42, 42, 42, 0.6); border-radius: 10px; padding: 20px; margin-top: 20px; border-left: 4px solid var(--primary-gold);">
+                    <h4 style="color: var(--primary-gold); margin-bottom: 15px;">Советы для изучающих китайский:</h4>
+                    <ul style="list-style-type: none; padding-left: 0;">
+                        <li style="margin-bottom: 10px; padding-left: 20px; position: relative;">
+                            <span style="color: var(--primary-red); position: absolute; left: 0;">🎯</span>
+                            <strong>Начните с тонов:</strong> Уделяйте особое внимание тонам с самого начала
+                        </li>
+                        <li style="margin-bottom: 10px; padding-left: 20px; position: relative;">
+                            <span style="color: var(--primary-red); position: absolute; left: 0;">🎯</span>
+                            <strong>Учите радикалы:</strong> Знание основных ключей поможет запоминать иероглифы
+                        </li>
+                        <li style="margin-bottom: 10px; padding-left: 20px; position: relative;">
+                            <span style="color: var(--primary-red); position: absolute; left: 0;">🎯</span>
+                            <strong>Практикуйте письмо:</strong> Пишите иероглифы от руки для лучшего запоминания
+                        </li>
+                        <li style="margin-bottom: 10px; padding-left: 20px; position: relative;">
+                            <span style="color: var(--primary-red); position: absolute; left: 0;">🎯</span>
+                            <strong>Слушайте носителей:</strong> Смотрите китайские фильмы и слушайте музыку
+                        </li>
+                        <li style="margin-bottom: 10px; padding-left: 20px; position: relative;">
+                            <span style="color: var(--primary-red); position: absolute; left: 0;">🎯</span>
+                            <strong>Не бойтесь ошибок:</strong> Китайцы ценят попытки иностранцев говорить на их языке
+                        </li>
+                    </ul>
+                </div>
+                
+                <div style="background-color: rgba(42, 42, 42, 0.6); border-radius: 10px; padding: 20px; margin-top: 20px; border-left: 4px solid var(--primary-red);">
+                    <h4 style="color: var(--primary-gold); margin-bottom: 15px;">Интересные культурные факты:</h4>
+                    <ul style="list-style-type: none; padding-left: 0;">
+                        <li style="margin-bottom: 10px; padding-left: 20px; position: relative;">
+                            <span style="color: var(--primary-red); position: absolute; left: 0;">🎎</span>
+                            <strong>Числа имеют значение:</strong> 8 считается счастливым, 4 — несчастливым (созвучно со "смерть")
+                        </li>
+                        <li style="margin-bottom: 10px; padding-left: 20px; position: relative;">
+                            <span style="color: var(--primary-red); position: absolute; left: 0;">🎎</span>
+                            <strong>Цвета символичны:</strong> Красный — удача, счастье; белый — траур
+                        </li>
+                        <li style="margin-bottom: 10px; padding-left: 20px; position: relative;">
+                            <span style="color: var(--primary-red); position: absolute; left: 0;">🎎</span>
+                            <strong>Диалекты:</strong> Существует 7 основных диалектных групп, но официальный — путунхуа
+                        </li>
+                        <li style="margin-bottom: 10px; padding-left: 20px; position: relative;">
+                            <span style="color: var(--primary-red); position: absolute; left: 0;">🎎</span>
+                            <strong>Китайский в мире:</strong> Родной язык для 1.3 млрд человек, самый распространенный в мире
+                        </li>
+                    </ul>
+                </div>
+                
+                <div style="text-align: center; margin-top: 30px; padding: 20px; background: linear-gradient(135deg, rgba(198, 40, 40, 0.1), rgba(255, 215, 0, 0.1)); border-radius: 10px;">
+                    <p style="font-size: 1.2rem; color: var(--primary-gold); font-style: italic; margin-bottom: 10px;">
+                        "Изучение китайского — это не просто изучение языка, это погружение в древнюю культуру и новый способ мышления."
+                    </p>
+                    <p style="color: rgba(255, 255, 255, 0.8);">
+                        千里之行，始于足下 — Путь в тысячу ли начинается с первого шага
+                    </p>
+                </div>
+                
+                <p style="line-height: 1.6; margin-top: 25px; font-size: 1.1rem; color: rgba(255, 255, 255, 0.9); text-align: center;">
+                    Правильное произношение тонов очень важно в китайском языке, так как один и тот же слог с разными тонами может иметь совершенно разные значения. Удачи в изучении!
+                </p>
+            </div>
+        </div>
+        
+        <div class="content-section" id="progress">
+            <h2 class="section-title">Ваш прогресс</h2>
+            <div class="stats">
+                <div class="stat">
+                    <div class="stat-value" id="learned-chars">0</div>
+                    <div>Изучено иероглифов</div>
+                </div>
+                <div class="stat">
+                    <div class="stat-value" id="correct-answers">0%</div>
+                    <div>Правильных ответов</div>
+                </div>
+                <div class="stat">
+                    <div class="stat-value" id="study-days">0</div>
+                    <div>Дней обучения</div>
+                </div>
+                <div class="stat">
+                    <div class="stat-value" id="due-items">0</div>
+                    <div>К повторению сегодня</div>
+                </div>
+                <div class="stat">
+                    <div class="stat-value" id="new-target">0</div>
+                    <div>Новых сегодня</div>
+                </div>
+            </div>
+            <div class="progress-bar">
+                <div class="progress" id="overall-progress"></div>
+            </div>
+        </div>
+        
+        <footer>
+            DragonSpeaker &copy; 2026 - Михелашвили Майя и Тараканова Варвара
+        
+            <div id="dataset-status" class="dataset-status" aria-live="polite" style="display:none"></div>
+        </footer>
+    </div>
+
+    <!-- JavaScript код с добавлением новой функции тестирования пиньинь -->
+
+    <script src="data/hsk1.js"></script>
+<script src="js/app.js" defer></script>
+</body>
+</html>
